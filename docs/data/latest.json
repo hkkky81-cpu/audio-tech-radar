@@ -1,14 +1,105 @@
 {
-  "generated_at": "2026-12-28T03:00:32Z",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-29T04:46:54Z",
+  "date": "2026-12-29",
   "items": [
+    {
+      "kind": "github",
+      "title": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. Topics: ai, audiobook, cuda, dubbing, elevenlabs-alternative, huggingface, local-first, mlx, omnivoice-studio, speech-to-text, text-to-speech, transcription, translate, tts, voice-ai, voice-cloning, voice-generation, voicestudio, workflow.",
+      "source": "GitHub",
+      "published_at": "2026-12-29T04:45:40Z",
+      "authors": [],
+      "tags": [
+        "speech_generation",
+        "speech_understanding",
+        "video_editing"
+      ],
+      "metrics": {
+        "stars": 137312,
+        "forks": 15405,
+        "language": "Python",
+        "created_at": "2026-04-09T21:40:26Z",
+        "homepage": "https://voicestudio.sh"
+      },
+      "score": 95.0,
+      "why_cn": "开源方向：语音生成、语音理解、视频编辑/理解；当前约 137,312 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "1c9d47a97945",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "text-to-speech",
+        "voice cloning",
+        "speech-to-text",
+        "video dubbing"
+      ],
+      "creative_cn": "可快速复刻一个「语音生成 + 语音理解」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "808daa56ad905d39",
+      "icon": "🧩",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "开源项目",
+      "resource_links": {
+        "code": "https://github.com/debpalash/VoiceStudio",
+        "project": "https://voicestudio.sh"
+      },
+      "first_seen_at": "2026-08-20",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "github",
+      "title": "k2-fsa/sherpa-onnx",
+      "url": "https://github.com/k2-fsa/sherpa-onnx",
+      "summary": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages Topics: aarch64, android, arm32, asr, cpp, csharp, dotnet, ios, lazarus, linux, macos, mfc, object-pascal, onnx, raspberry-pi, risc-v, speech-to-text, text-to-speech, vits, windows.",
+      "source": "GitHub",
+      "published_at": "2026-12-29T04:24:27Z",
+      "authors": [],
+      "tags": [
+        "speech_editing",
+        "speech_understanding",
+        "speech_generation"
+      ],
+      "metrics": {
+        "stars": 16964,
+        "forks": 2093,
+        "language": "C++",
+        "created_at": "2022-09-01T05:47:33Z",
+        "homepage": "https://k2-fsa.github.io/sherpa/onnx/index.html"
+      },
+      "score": 94.0,
+      "why_cn": "开源方向：语音编辑/转换、语音理解、语音生成；当前约 16,964 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "620bb301deb0",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "speech enhancement",
+        "source separation",
+        "speech-to-text",
+        "speaker diarization",
+        "text-to-speech"
+      ],
+      "creative_cn": "可快速复刻一个「语音编辑/转换 + 语音理解」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "4ae34b151f0e3c77",
+      "icon": "🧩",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "开源项目",
+      "resource_links": {
+        "code": "https://github.com/k2-fsa/sherpa-onnx",
+        "project": "https://k2-fsa.github.io/sherpa/onnx/index.html"
+      },
+      "first_seen_at": "2026-09-06",
+      "last_seen_at": "2026-12-29"
+    },
     {
       "kind": "github",
       "title": "0xShug0/audio.cpp",
       "url": "https://github.com/0xShug0/audio.cpp",
       "summary": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency. Topics: ace-music, ai, amd-gpu, apple-silicon, asr, audio, cpp, ggml, minimax-music3, music-generation, speech-analysis, speech-to-speech, speech-to-text, text-to-speech, tts, voice-ai, voice-cloning, voice-conversion, vulkan, yue2.",
       "source": "GitHub",
-      "published_at": "2026-12-28T01:51:14Z",
+      "published_at": "2026-12-29T02:29:41Z",
       "authors": [],
       "tags": [
         "music",
@@ -17,14 +108,14 @@
         "speech_understanding"
       ],
       "metrics": {
-        "stars": 5177,
-        "forks": 694,
+        "stars": 5203,
+        "forks": 702,
         "language": "C++",
         "created_at": "2026-06-23T15:40:46Z",
         "homepage": ""
       },
-      "score": 91.6,
-      "why_cn": "开源方向：音乐智能、语音编辑/转换、语音生成；当前约 5,177 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "score": 91.4,
+      "why_cn": "开源方向：音乐智能、语音编辑/转换、语音生成；当前约 5,203 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
       "item_id": "5c5fe1625dc4",
       "title_cn": "",
       "summary_cn": "",
@@ -45,15 +136,15 @@
         "code": "https://github.com/0xShug0/audio.cpp"
       },
       "first_seen_at": "2026-08-23",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
       "title": "KittenML/multimodal.cpp",
       "url": "https://github.com/KittenML/multimodal.cpp",
-      "summary": "Run speech, transcription, image and video models locally in native C++: one CLI and an OpenAI-compatible server for CPUs, NVIDIA, AMD, Mac, Android and iPhone Topics: asr, cpp, cuda, edge-ai, ggml, image-generation, local-ai, metal, on-device, openai-compatible, rocm, speech-recognition, speech-to-text, text-to-image, text-to-speech, text-to-video, tts, video-generation.",
+      "summary": "Run speech, transcription, image and video models locally in native C++: one CLI and an OpenAI-compatible server for CPUs, NVIDIA, AMD, Mac, Android and iPhone Topics: asr, cpp, cuda, edge-ai, ggml, gguf, image-generation, local-ai, metal, on-device, openai-compatible, rocm, speech-recognition, speech-to-text, text-to-image, text-to-speech, text-to-video, tts, video-generation, voice-cloning.",
       "source": "GitHub",
-      "published_at": "2026-12-28T02:54:55Z",
+      "published_at": "2026-12-29T04:40:01Z",
       "authors": [],
       "tags": [
         "speech_generation",
@@ -61,14 +152,14 @@
         "video_generation"
       ],
       "metrics": {
-        "stars": 52,
+        "stars": 60,
         "forks": 9,
         "language": "C++",
         "created_at": "2026-12-11T18:32:32Z",
         "homepage": "https://huggingface.co/KittenML/multimodal.cpp-ggufs"
       },
-      "score": 90.7,
-      "why_cn": "开源方向：语音生成、语音理解、视频生成；当前约 52 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "score": 91.0,
+      "why_cn": "开源方向：语音生成、语音理解、视频生成；当前约 60 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
       "item_id": "60a65bbe9836",
       "title_cn": "",
       "summary_cn": "",
@@ -78,7 +169,7 @@
         "text-to-video"
       ],
       "creative_cn": "可快速复刻一个「语音生成 + 语音理解」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "efe66547cd0e5699",
+      "enrichment_fingerprint": "f7579b26b1911d64",
       "icon": "🧩",
       "product_name_cn": "",
       "company_cn": "",
@@ -89,89 +180,7 @@
         "project": "https://huggingface.co/KittenML/multimodal.cpp-ggufs"
       },
       "first_seen_at": "2026-12-27",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "github",
-      "title": "storytold/filmcraft",
-      "url": "https://github.com/storytold/filmcraft",
-      "summary": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust Topics: art, rust, video, video-editing, video-editor, video-processing.",
-      "source": "GitHub",
-      "published_at": "2026-12-28T02:49:47Z",
-      "authors": [],
-      "tags": [
-        "video_editing"
-      ],
-      "metrics": {
-        "stars": 20419,
-        "forks": 7987,
-        "language": "Rust",
-        "created_at": "2026-09-30T13:41:20Z",
-        "homepage": "https://getartcraft.com/apps/filmcraft"
-      },
-      "score": 87.4,
-      "why_cn": "开源方向：视频编辑/理解；当前约 20,419 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "3da44e26d495",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "video editor"
-      ],
-      "creative_cn": "可快速复刻一个「视频编辑/理解」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "c7ada7ad168fd7a6",
-      "icon": "🧩",
-      "product_name_cn": "",
-      "company_cn": "",
-      "what_is_it_cn": "",
-      "resource_type_cn": "开源项目",
-      "resource_links": {
-        "code": "https://github.com/storytold/filmcraft",
-        "project": "https://getartcraft.com/apps/filmcraft"
-      },
-      "first_seen_at": "2026-10-12",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "github",
-      "title": "leon-ai/leon",
-      "url": "https://github.com/leon-ai/leon",
-      "summary": "🧠 Leon is your open-source personal assistant. Topics: ai, ai-agent, ai-assistant, artificial-intelligence, assistant, automation, bot, chatbot, leon, nodejs, offline, personal-assistant, privacy, python, speech-recognition, speech-synthesis, speech-to-text, text-to-speech, virtual-assistant, voice-assistant.",
-      "source": "GitHub",
-      "published_at": "2026-12-28T02:15:08Z",
-      "authors": [],
-      "tags": [
-        "speech_generation",
-        "speech_understanding"
-      ],
-      "metrics": {
-        "stars": 17802,
-        "forks": 1505,
-        "language": "TypeScript",
-        "created_at": "2019-02-10T12:25:12Z",
-        "homepage": "https://getleon.ai"
-      },
-      "score": 87.0,
-      "why_cn": "开源方向：语音生成、语音理解；当前约 17,802 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "5c8cabb6433b",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "text-to-speech",
-        "speech-to-text"
-      ],
-      "creative_cn": "可快速复刻一个「语音生成 + 语音理解」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "e443c70b6c47cd99",
-      "icon": "🧩",
-      "product_name_cn": "",
-      "company_cn": "",
-      "what_is_it_cn": "",
-      "resource_type_cn": "开源项目",
-      "resource_links": {
-        "code": "https://github.com/leon-ai/leon",
-        "project": "https://getleon.ai"
-      },
-      "first_seen_at": "2026-09-06",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
@@ -179,7 +188,7 @@
       "url": "https://github.com/R3gm/SoniTranslate",
       "summary": "Synchronized Translation for Videos. Video dubbing Topics: asr, audio-processing, automatic-dubbing, diarization, document-translator, dubbing, speech-to-text, stt, subtitle-to-speech, text-to-speech, translate-audio, translate-video, translation, tts, video-dubbing.",
       "source": "GitHub",
-      "published_at": "2026-12-27T01:55:59Z",
+      "published_at": "2026-12-29T01:43:44Z",
       "authors": [],
       "tags": [
         "speech_generation",
@@ -188,12 +197,12 @@
       ],
       "metrics": {
         "stars": 1440,
-        "forks": 360,
+        "forks": 359,
         "language": "Python",
         "created_at": "2023-06-27T22:32:23Z",
         "homepage": ""
       },
-      "score": 86.1,
+      "score": 88.8,
       "why_cn": "开源方向：语音生成、语音理解、视频编辑/理解；当前约 1,440 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
       "item_id": "07a8776218ae",
       "title_cn": "",
@@ -214,173 +223,223 @@
         "code": "https://github.com/R3gm/SoniTranslate"
       },
       "first_seen_at": "2026-08-30",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
-      "title": "ACE-Music/ACE-Music-V1-Flash",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. Topics: llama-cpp, local-ai, looped-transformer, mlx, music-generation, song-generation, text-to-audio, text-to-music, vllm.",
+      "title": "mirli-ai/soundbox",
+      "url": "https://github.com/mirli-ai/soundbox",
+      "summary": "Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models. Desktop app for Windows, macOS and Linux, an HTTP API, and a 49-tool MCP server with skills for Claude Code. Topics: ai-music, ai-sound-effects, ai-voice, audio-generation, claude-code, elevenlabs-alternative, game-audio, local-ai, local-tts, mcp, mcp-server, music-generation, sfx, sound-effects, stable-audio, suno-alternative, text-to-audio, text-to-speech, tts, voice-cloning.",
       "source": "GitHub",
-      "published_at": "2026-12-28T02:53:44Z",
-      "authors": [],
-      "tags": [
-        "audio_generation"
-      ],
-      "metrics": {
-        "stars": 8390,
-        "forks": 448,
-        "language": "JavaScript",
-        "created_at": "2026-12-11T04:21:45Z",
-        "homepage": "https://acemusic.ai"
-      },
-      "score": 85.6,
-      "why_cn": "开源方向：音频/音效生成；当前约 8,390 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "682e7faecb2c",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "text-to-audio"
-      ],
-      "creative_cn": "可快速复刻一个「音频/音效生成」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "a6c3485e2c243c29",
-      "icon": "🧩",
-      "product_name_cn": "",
-      "company_cn": "",
-      "what_is_it_cn": "",
-      "resource_type_cn": "开源项目",
-      "resource_links": {
-        "code": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-        "project": "https://acemusic.ai"
-      },
-      "first_seen_at": "2026-12-12",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "github",
-      "title": "swax/dub-anything",
-      "url": "https://github.com/swax/dub-anything",
-      "summary": "A tool that allows AI to direct the dubbing process, uses the original actor voices and does the audio generation on your local PC Topics: ai-dubbing, cuda, dubbing, indextts, local-ai, localization, omnivoice, python, speech-recognition, subtitles, text-to-speech, translation, video-dubbing, voice-cloning, whisper.",
-      "source": "GitHub",
-      "published_at": "2026-12-28T00:32:36Z",
-      "authors": [],
-      "tags": [
-        "audio_generation",
-        "speech_generation"
-      ],
-      "metrics": {
-        "stars": 109,
-        "forks": 12,
-        "language": "Python",
-        "created_at": "2026-10-07T04:04:04Z",
-        "homepage": ""
-      },
-      "score": 84.9,
-      "why_cn": "开源方向：音频/音效生成、语音生成；当前约 109 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "c116d392ad31",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "audio generation",
-        "text-to-speech"
-      ],
-      "creative_cn": "可快速复刻一个「音频/音效生成 + 语音生成」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "c468f0dbb94ebf13",
-      "icon": "🧩",
-      "product_name_cn": "",
-      "company_cn": "",
-      "what_is_it_cn": "",
-      "resource_type_cn": "开源项目",
-      "resource_links": {
-        "code": "https://github.com/swax/dub-anything"
-      },
-      "first_seen_at": "2026-10-16",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "github",
-      "title": "subclip-app/community-video-editing-skills",
-      "url": "https://github.com/subclip-app/community-video-editing-skills",
-      "summary": "The largest free directory of video editing skills for AI agents: Claude Code, Codex, Cursor and Subclip. Looping previews, one command install, open to submissions. Topics: agent-skills, ai-agents, ai-video, ai-video-editor, claude-code, codex, community, cursor, hyperframes, mcp, motion-graphics, remotion, skills, subclip, text-to-video, video-editing, video-editing-skills.",
-      "source": "GitHub",
-      "published_at": "2026-12-27T21:26:55Z",
-      "authors": [],
-      "tags": [
-        "video_editing",
-        "video_generation"
-      ],
-      "metrics": {
-        "stars": 115,
-        "forks": 9,
-        "language": "JavaScript",
-        "created_at": "2026-11-22T20:15:50Z",
-        "homepage": "https://www.subclip.app"
-      },
-      "score": 84.6,
-      "why_cn": "开源方向：视频编辑/理解、视频生成；当前约 115 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "50648fe53d62",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "video editing",
-        "text-to-video"
-      ],
-      "creative_cn": "可快速复刻一个「视频编辑/理解 + 视频生成」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "67f02e8917f340ef",
-      "icon": "🧩",
-      "product_name_cn": "",
-      "company_cn": "",
-      "what_is_it_cn": "",
-      "resource_type_cn": "开源项目",
-      "resource_links": {
-        "code": "https://github.com/subclip-app/community-video-editing-skills",
-        "project": "https://www.subclip.app"
-      },
-      "first_seen_at": "2026-12-08",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "github",
-      "title": "Hash-7777/Opus-5.6_blender_motion_graphics_skill",
-      "url": "https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill",
-      "summary": "Text in, film out: an open source AI agent skill that turns one sentence into a 3D motion graphics video in Blender, with voice cloning, original music and hooks built on psychology. Topics: 3d-animation, agent-skills, ai-agents, ai-video, blender, blender-python, explainer-video, kinetic-typography, launch-video, logo-animation, marketing-psychology, motion-graphics, opus5-6, procedural-animation, product-video, python, text-to-speech, text-to-video, video-generation, voice-cloning.",
-      "source": "GitHub",
-      "published_at": "2026-12-28T02:03:38Z",
+      "published_at": "2026-12-29T04:38:49Z",
       "authors": [],
       "tags": [
         "speech_generation",
-        "video_generation"
+        "audio_generation"
       ],
       "metrics": {
-        "stars": 83,
-        "forks": 14,
-        "language": "Python",
-        "created_at": "2026-12-25T12:49:43Z",
-        "homepage": "https://youtu.be/Xw0nJ5JlBZQ?si=Dvy6fYZ6nDUGJxbz"
+        "stars": 645,
+        "forks": 59,
+        "language": "TypeScript",
+        "created_at": "2026-10-13T20:54:04Z",
+        "homepage": "https://mirli.app"
       },
-      "score": 84.5,
-      "why_cn": "开源方向：语音生成、视频生成；当前约 83 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "2eb272a50083",
+      "score": 88.6,
+      "why_cn": "开源方向：语音生成、音频/音效生成；当前约 645 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "4586fe5dd146",
       "title_cn": "",
       "summary_cn": "",
       "keywords_cn": [
         "text-to-speech",
         "voice cloning",
-        "text-to-video"
+        "text-to-audio"
       ],
-      "creative_cn": "可快速复刻一个「语音生成 + 视频生成」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "e6a6665efb23cb7b",
+      "creative_cn": "可快速复刻一个「语音生成 + 音频/音效生成」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "e1fbf46f627415f0",
       "icon": "🧩",
       "product_name_cn": "",
       "company_cn": "",
       "what_is_it_cn": "",
       "resource_type_cn": "开源项目",
       "resource_links": {
-        "code": "https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill",
-        "project": "https://youtu.be/Xw0nJ5JlBZQ?si=Dvy6fYZ6nDUGJxbz"
+        "code": "https://github.com/mirli-ai/soundbox",
+        "project": "https://mirli.app"
       },
-      "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-28"
+      "first_seen_at": "2026-12-11",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "github",
+      "title": "banzhangcaptain/ComfyUI-Banzhang-All",
+      "url": "https://github.com/banzhangcaptain/ComfyUI-Banzhang-All",
+      "summary": "ComfyUI nodes for MiniMax H3: seamless multi-segment continuation, audio-driven & multi-image one-click MV, 3-pass HD video on 6GB GPU, plus face swap, upscaling & frame interpolation. MiniMax H3 ComfyUI 插件：多段无缝续接、音频驱动与多图驱动一键 MV、三采高清 6GB 显存，含换脸、超分与插帧。 Topics: ai-video, audio-to-video, chinese, comfyui, comfyui-workflow, face-swap, frame-interpolation, generative-ai, image-to-video, lora, low-vram, minimax-h3, multi-image, music-video, stable-diffusion, super-resolution, text-to-video, video-editing, video-extension, video-generation.",
+      "source": "GitHub",
+      "published_at": "2026-12-29T01:39:46Z",
+      "authors": [],
+      "tags": [
+        "video_generation",
+        "multimodal_creation"
+      ],
+      "metrics": {
+        "stars": 292,
+        "forks": 39,
+        "language": "Python",
+        "created_at": "2026-11-12T06:37:26Z",
+        "homepage": "https://space.bilibili.com/15838129"
+      },
+      "score": 86.7,
+      "why_cn": "开源方向：视频生成、跨模态创作；当前约 292 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "87a0f192ae30",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "text-to-video",
+        "image-to-video",
+        "audio-to-video"
+      ],
+      "creative_cn": "可快速复刻一个「视频生成 + 跨模态创作」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "5e6777f5be58b15b",
+      "icon": "🧩",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "开源项目",
+      "resource_links": {
+        "code": "https://github.com/banzhangcaptain/ComfyUI-Banzhang-All",
+        "project": "https://space.bilibili.com/15838129"
+      },
+      "first_seen_at": "2026-12-23",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "github",
+      "title": "abus-aikorea/voice-pro",
+      "url": "https://github.com/abus-aikorea/voice-pro",
+      "summary": "Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2 & F5-TTS, CosyVoice), with Whisper audio processing, YouTube download, Demucs vocal isolation, and multilingual translation. Topics: audiobook, faster-whisper, gradio, karaoke, podcasts, speech-recognition, speech-synthesis, speech-to-text, subtitles, text-to-speech, transcription, translator, tts, voice-cloning, voice-conversion, webui, whisper, whisperx, yt-dlp.",
+      "source": "GitHub",
+      "published_at": "2026-12-29T00:21:04Z",
+      "authors": [],
+      "tags": [
+        "speech_generation",
+        "speech_understanding"
+      ],
+      "metrics": {
+        "stars": 13578,
+        "forks": 1929,
+        "language": "Python",
+        "created_at": "2024-07-29T10:02:31Z",
+        "homepage": "https://www.wctokyoseoul.com"
+      },
+      "score": 86.0,
+      "why_cn": "开源方向：语音生成、语音理解；当前约 13,578 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "86f68b212c0d",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "text-to-speech",
+        "voice cloning",
+        "speech-to-text"
+      ],
+      "creative_cn": "可快速复刻一个「语音生成 + 语音理解」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "ea0a8edea8fc5d66",
+      "icon": "🧩",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "开源项目",
+      "resource_links": {
+        "code": "https://github.com/abus-aikorea/voice-pro",
+        "project": "https://www.wctokyoseoul.com"
+      },
+      "first_seen_at": "2026-12-09",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "github",
+      "title": "MachHongHai/HaizFlow",
+      "url": "https://github.com/MachHongHai/HaizFlow",
+      "summary": "Free Windows desktop app for AI video translation, subtitles and dubbing, with local CPU/GPU models, voice cloning, batch processing and video downloads. Topics: batch-processing, ffmpeg, gemini, local-ai, pyside6, python, speaker-diarization, speech-to-text, subtitle-editor, subtitles, text-to-speech, video-downloader, video-dubbing, video-translation, vietnamese, voice-cloning, whisper, windows.",
+      "source": "GitHub",
+      "published_at": "2026-12-29T01:31:37Z",
+      "authors": [],
+      "tags": [
+        "speech_generation",
+        "speech_understanding",
+        "video_editing"
+      ],
+      "metrics": {
+        "stars": 250,
+        "forks": 99,
+        "language": "Python",
+        "created_at": "2026-07-06T20:01:11Z",
+        "homepage": "https://haizflow.pages.dev/"
+      },
+      "score": 85.4,
+      "why_cn": "开源方向：语音生成、语音理解、视频编辑/理解；当前约 250 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "8ef44bcdd58b",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "text-to-speech",
+        "voice cloning",
+        "speech-to-text",
+        "video translation"
+      ],
+      "creative_cn": "可快速复刻一个「语音生成 + 语音理解」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "9fbf2055c2093f60",
+      "icon": "🧩",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "开源项目",
+      "resource_links": {
+        "code": "https://github.com/MachHongHai/HaizFlow",
+        "project": "https://haizflow.pages.dev/"
+      },
+      "first_seen_at": "2026-10-24",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "github",
+      "title": "dograh-hq/dograh",
+      "url": "https://github.com/dograh-hq/dograh",
+      "summary": "Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support. Topics: ai-calling, asterisk-ari, conversational-ai, inbound-calls, local-llm, no-code, on-prem-voice-agent-platform, open-source, open-source-voice-ai, outbound-calls, pipecat, python, self-hosted, speech-to-speech, speech-to-text, telephony, text-to-speech, vapi-alternative, voice-agents, voice-ai-platform.",
+      "source": "GitHub",
+      "published_at": "2026-12-29T03:33:38Z",
+      "authors": [],
+      "tags": [
+        "speech_generation",
+        "speech_understanding"
+      ],
+      "metrics": {
+        "stars": 6485,
+        "forks": 1694,
+        "language": "Python",
+        "created_at": "2025-09-09T08:48:29Z",
+        "homepage": "https://app.dograh.com"
+      },
+      "score": 85.0,
+      "why_cn": "开源方向：语音生成、语音理解；当前约 6,485 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "6564a172d555",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "text-to-speech",
+        "speech-to-text"
+      ],
+      "creative_cn": "可快速复刻一个「语音生成 + 语音理解」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "f6b3713863dab09a",
+      "icon": "🧩",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "开发工具",
+      "resource_links": {
+        "code": "https://github.com/dograh-hq/dograh",
+        "project": "https://app.dograh.com"
+      },
+      "first_seen_at": "2026-08-18",
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
@@ -388,7 +447,7 @@
       "url": "https://github.com/MCERQUA/OpenVoiceUI",
       "summary": "Voice-powered AI assistant platform — connect any LLM, any TTS, with a live web canvas, music generation, and agent orchestration using openclaw. Install: npx openvoiceui setup Topics: ai-agent, ai-assistant, ai-canvas, ai-voice, docker, flask, llm, music-generation, openclaw, pinokio, self-hosted, speech-to-text, stt, text-to-speech, tts, voice-agent, voice-ai, voice-assistant, voice-interface.",
       "source": "GitHub",
-      "published_at": "2026-12-28T02:55:03Z",
+      "published_at": "2026-12-29T02:53:26Z",
       "authors": [],
       "tags": [
         "music",
@@ -402,7 +461,7 @@
         "created_at": "2026-02-25T07:44:53Z",
         "homepage": "https://openvoiceui.com"
       },
-      "score": 83.8,
+      "score": 83.6,
       "why_cn": "开源方向：音乐智能、语音生成、语音理解；当前约 90 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
       "item_id": "af87b5710e5b",
       "title_cn": "",
@@ -424,7 +483,7 @@
         "project": "https://openvoiceui.com"
       },
       "first_seen_at": "2026-08-19",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
@@ -432,21 +491,21 @@
       "url": "https://github.com/IAHispano/Applio",
       "summary": "A simple, high-quality voice conversion tool focused on ease of use and performance. Topics: ai, applio, pytorch, rvc, speech, speech-to-speech, text-to-speech, tts, vc, vits, voice, voice-clone, voice-cloning, voice-conversion.",
       "source": "GitHub",
-      "published_at": "2026-12-27T21:59:06Z",
+      "published_at": "2026-12-28T23:15:22Z",
       "authors": [],
       "tags": [
         "speech_editing",
         "speech_generation"
       ],
       "metrics": {
-        "stars": 4249,
-        "forks": 675,
+        "stars": 4256,
+        "forks": 678,
         "language": "Python",
         "created_at": "2023-08-07T22:42:16Z",
         "homepage": "https://applio.org"
       },
-      "score": 83.7,
-      "why_cn": "开源方向：语音编辑/转换、语音生成；当前约 4,249 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "score": 83.6,
+      "why_cn": "开源方向：语音编辑/转换、语音生成；当前约 4,256 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
       "item_id": "8b75a7b3aaed",
       "title_cn": "",
       "summary_cn": "",
@@ -466,7 +525,50 @@
         "project": "https://applio.org"
       },
       "first_seen_at": "2026-08-24",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "github",
+      "title": "imagine-art/OpenHeyGen",
+      "url": "https://github.com/imagine-art/OpenHeyGen",
+      "summary": "Open-source HeyGen alternative for presenter videos. Turn scripts and recordings into editable scenes, talking avatars and captioned videos. Export in your browser or connect local models and API keys. Topics: ai-avatar, ai-video, ai-video-generator, audio-editor, byok, generative-ai, heygen, heygen-alternative, imagineart, lip-sync, local-first, open-source, react, speech-enhancement, subtitles, talking-head, text-to-speech, video-editor, video-studio, video-transcription.",
+      "source": "GitHub",
+      "published_at": "2026-12-29T04:43:41Z",
+      "authors": [],
+      "tags": [
+        "avatar_lipsync",
+        "speech_generation"
+      ],
+      "metrics": {
+        "stars": 42,
+        "forks": 22,
+        "language": "TypeScript",
+        "created_at": "2026-12-26T10:56:10Z",
+        "homepage": "https://imagine-art.github.io/OpenHeyGen/"
+      },
+      "score": 83.3,
+      "why_cn": "开源方向：数字人/口型、语音生成；当前约 42 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "71c9b5e38018",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "talking avatar",
+        "lip-sync",
+        "text-to-speech"
+      ],
+      "creative_cn": "可快速复刻一个「数字人/口型 + 语音生成」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "5c3f0e7ac55af849",
+      "icon": "🧩",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "开发工具",
+      "resource_links": {
+        "code": "https://github.com/imagine-art/OpenHeyGen",
+        "project": "https://imagine-art.github.io/OpenHeyGen/"
+      },
+      "first_seen_at": "2026-12-27",
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
@@ -474,7 +576,7 @@
       "url": "https://github.com/NeuroBrix/neurobrix",
       "summary": "Run real AI models on the GPU you already own: language, speech, image and video models from one engine and one container format, with or without PyTorch. NVIDIA, AMD, Intel and Apple GPUs, on Linux, Windows and macOS. Apache 2.0. Topics: ai, cuda, deep-learning, diffusion-models, gpu, image-to-video, inference-engine, llm, local-inference, metal, mixture-of-experts, multimodal, pytorch, speech-to-text, super-resolution, text-to-image, text-to-speech, text-to-video, triton, triton-kernels.",
       "source": "GitHub",
-      "published_at": "2026-12-28T02:56:14Z",
+      "published_at": "2026-12-29T04:12:12Z",
       "authors": [],
       "tags": [
         "video_generation",
@@ -482,14 +584,14 @@
         "speech_understanding"
       ],
       "metrics": {
-        "stars": 70,
+        "stars": 71,
         "forks": 0,
         "language": "Python",
         "created_at": "2026-02-04T15:18:38Z",
         "homepage": "https://neurobrix.org"
       },
       "score": 83.3,
-      "why_cn": "开源方向：视频生成、语音生成、语音理解；当前约 70 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "why_cn": "开源方向：视频生成、语音生成、语音理解；当前约 71 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
       "item_id": "04179d2f2c8b",
       "title_cn": "",
       "summary_cn": "",
@@ -511,93 +613,88 @@
         "project": "https://neurobrix.org"
       },
       "first_seen_at": "2026-10-12",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
-      "title": "openslop/openslop",
-      "url": "https://github.com/openslop/openslop",
-      "summary": "The open-source AI production studio. Chat your way to finished films, shows, audiobooks, music videos, documentaries, dramas, and more. Topics: agentic-ai, ai, ai-video, animation, anime, audiobook, claude, elevenlabs, filmmaking, generative-ai, image-generation, nextjs, open-source, openai, remotion, storytelling, text-to-speech, text-to-video, video-generation, video-production.",
+      "title": "sfumato-ai/tela",
+      "url": "https://github.com/sfumato-ai/tela",
+      "summary": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5 Topics: attention, blackwell, controlnet, cplusplus, cuda, diffusion-models, ideogram, image-generation, image-to-video, inference, inpainting, minimax, minimax-h3, nvfp4, quantization, seedvr2, text-to-video, upscaler, upscaling, video-generation.",
       "source": "GitHub",
-      "published_at": "2026-12-28T02:48:02Z",
+      "published_at": "2026-12-29T00:24:34Z",
       "authors": [],
       "tags": [
-        "multimodal_creation",
-        "speech_generation",
         "video_generation"
       ],
       "metrics": {
-        "stars": 55,
-        "forks": 76,
-        "language": "TypeScript",
-        "created_at": "2026-03-04T08:11:55Z",
-        "homepage": "https://openslop.ai"
+        "stars": 3328,
+        "forks": 369,
+        "language": "C++",
+        "created_at": "2026-11-29T20:33:26Z",
+        "homepage": "https://huggingface.co/sfumato-ai/MiniMax-H3-INT4"
       },
-      "score": 82.8,
-      "why_cn": "开源方向：跨模态创作、语音生成、视频生成；当前约 55 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "55f1078bf119",
+      "score": 83.3,
+      "why_cn": "开源方向：视频生成；当前约 3,328 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "6057cebfcec9",
       "title_cn": "",
       "summary_cn": "",
       "keywords_cn": [
-        "music video",
-        "text-to-speech",
-        "text-to-video"
+        "text-to-video",
+        "image-to-video"
       ],
-      "creative_cn": "可快速复刻一个「跨模态创作 + 语音生成」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "5a9a040559c557e1",
+      "creative_cn": "可快速复刻一个「视频生成」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "f0c355f385a330f6",
       "icon": "🧩",
       "product_name_cn": "",
       "company_cn": "",
       "what_is_it_cn": "",
       "resource_type_cn": "开源项目",
       "resource_links": {
-        "code": "https://github.com/openslop/openslop",
-        "project": "https://openslop.ai"
+        "code": "https://github.com/sfumato-ai/tela",
+        "project": "https://huggingface.co/sfumato-ai/MiniMax-H3-INT4"
       },
-      "first_seen_at": "2026-11-27",
-      "last_seen_at": "2026-12-28"
+      "first_seen_at": "2026-12-25",
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
-      "title": "saasagelabs/twring",
-      "url": "https://github.com/saasagelabs/twring",
-      "summary": "Call the AI agents you already run, and let them call you back. Live voice for Hermes, Claude Code, Codex and your own agent. iPhone and Android app, self-hosted with one command. Topics: agent-client-protocol, ai-agents, ai-assistant, android, claude, claude-code, codex, hermes-agent, ios, livekit, mcp, mcp-server, react-native, self-hosted, speech-to-text, text-to-speech, voice-agent, voice-ai, voice-assistant, webrtc.",
+      "title": "modelscope/FunClip",
+      "url": "https://github.com/modelscope/FunClip",
+      "summary": "FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI. Topics: ai-tools, ai-video-editing, asr, auto-subtitles, chinese, content-creation, funasr, funclip, gradio, llm, paraformer, speech-recognition, speech-to-text, subtitles-generator, transcription, video-editing, video-processing, video-subtitles, video-transcription, whisper-alternative.",
       "source": "GitHub",
-      "published_at": "2026-12-28T01:39:49Z",
+      "published_at": "2026-12-29T03:56:01Z",
       "authors": [],
       "tags": [
-        "speech_generation",
         "speech_understanding"
       ],
       "metrics": {
-        "stars": 32,
-        "forks": 6,
-        "language": "TypeScript",
-        "created_at": "2026-11-03T01:42:43Z",
-        "homepage": "https://twring.com"
+        "stars": 6743,
+        "forks": 828,
+        "language": "Python",
+        "created_at": "2023-05-17T07:23:44Z",
+        "homepage": "https://huggingface.co/spaces/FunAudioLLM/FunClip"
       },
-      "score": 82.7,
-      "why_cn": "开源方向：语音生成、语音理解；当前约 32 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "8d939202ba32",
+      "score": 83.1,
+      "why_cn": "开源方向：语音理解；当前约 6,743 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "9c1ab86aa97e",
       "title_cn": "",
       "summary_cn": "",
       "keywords_cn": [
-        "text-to-speech",
         "speech-to-text"
       ],
-      "creative_cn": "可快速复刻一个「语音生成 + 语音理解」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "465bef879ecd1ac1",
+      "creative_cn": "可快速复刻一个「语音理解」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "fa19b07136a3c62d",
       "icon": "🧩",
       "product_name_cn": "",
       "company_cn": "",
       "what_is_it_cn": "",
       "resource_type_cn": "开源项目",
       "resource_links": {
-        "code": "https://github.com/saasagelabs/twring",
-        "project": "https://twring.com"
+        "code": "https://github.com/modelscope/FunClip",
+        "demo": "https://huggingface.co/spaces/FunAudioLLM/FunClip"
       },
-      "first_seen_at": "2026-11-27",
-      "last_seen_at": "2026-12-28"
+      "first_seen_at": "2026-08-31",
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
@@ -605,7 +702,7 @@
       "url": "https://github.com/animede/Diffusers_minimax-h3",
       "summary": "MiniMax-H3 (video + synchronized audio, 33B) on diffusers — 9.7s per still, 44.2s per 5s clip on 48GB, with every speedup verified byte-identical Topics: audio-to-video, diffusers, lip-sync, minimax, pytorch, quantization, text-to-video, video-generation.",
       "source": "GitHub",
-      "published_at": "2026-12-27T06:59:21Z",
+      "published_at": "2026-12-28T14:05:10Z",
       "authors": [],
       "tags": [
         "avatar_lipsync",
@@ -619,7 +716,7 @@
         "created_at": "2026-08-06T09:33:36Z",
         "homepage": ""
       },
-      "score": 81.8,
+      "score": 82.5,
       "why_cn": "开源方向：数字人/口型、跨模态创作、视频生成；当前约 115 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
       "item_id": "3369e5d76f8f",
       "title_cn": "",
@@ -640,72 +737,30 @@
         "code": "https://github.com/animede/Diffusers_minimax-h3"
       },
       "first_seen_at": "2026-10-09",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
-      "title": "imagine-art/OpenHeyGen",
-      "url": "https://github.com/imagine-art/OpenHeyGen",
-      "summary": "Open-source HeyGen alternative and presenter video studio: turn a script, presenter photo and voice into a captioned talking video in the browser or with local model plugins. Bring your own keys (local runner, ImagineArt, fal, ElevenLabs, OpenAI-compatible). Topics: ai-avatar, ai-video, ai-video-generator, byok, generative-ai, heygen, heygen-alternative, imagineart, lip-sync, local-first, open-source, react, subtitles, talking-head, text-to-speech, typescript, video-editor, video-studio, vite, voice-cloning.",
+      "title": "ChatCut-Inc/agent-plugin",
+      "url": "https://github.com/ChatCut-Inc/agent-plugin",
+      "summary": "AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work and Qwen Work: edit your own footage by chatting, add captions and subtitles, remove silences and filler words, create motion graphics, and export an editable timeline. Topics: agent-skills, ai-video-editor, captions, chatgpt, claude-code, codex, codex-plugin, cursor, dsh-plugin, gemini-cli, mcp, mcp-server, model-context-protocol, motion-graphics, music-generation, subtitles, text-to-speech, transcription, video-editing, video-generation.",
       "source": "GitHub",
-      "published_at": "2026-12-27T17:39:51Z",
-      "authors": [],
-      "tags": [
-        "avatar_lipsync",
-        "speech_generation"
-      ],
-      "metrics": {
-        "stars": 32,
-        "forks": 6,
-        "language": "TypeScript",
-        "created_at": "2026-12-26T10:56:10Z",
-        "homepage": "https://imagine-art.github.io/OpenHeyGen/"
-      },
-      "score": 81.7,
-      "why_cn": "开源方向：数字人/口型、语音生成；当前约 32 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "71c9b5e38018",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "lip-sync",
-        "text-to-speech"
-      ],
-      "creative_cn": "可快速复刻一个「数字人/口型 + 语音生成」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "66a587cf74ee3d6c",
-      "icon": "🧩",
-      "product_name_cn": "",
-      "company_cn": "",
-      "what_is_it_cn": "",
-      "resource_type_cn": "开源项目",
-      "resource_links": {
-        "code": "https://github.com/imagine-art/OpenHeyGen",
-        "project": "https://imagine-art.github.io/OpenHeyGen/"
-      },
-      "first_seen_at": "2026-12-27",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "github",
-      "title": "MartinDelophy/ai-video-editor",
-      "url": "https://github.com/MartinDelophy/ai-video-editor",
-      "summary": "Open-source, local-first video editor where creators and AI agents edit the same real timeline. Topics: agent-skills, ai-music, ai-video-editor, ai-voiceover, automatic-captions, browser-ai, joyvasa, liveportrait, modelscope, onnx, pwa, react, talking-avatar, text-to-speech, video-editor, video-processing, video-restoration, webassembly, webcodecs, webgpu.",
-      "source": "GitHub",
-      "published_at": "2026-12-28T02:00:23Z",
+      "published_at": "2026-12-29T04:23:20Z",
       "authors": [],
       "tags": [
         "speech_generation",
         "video_editing"
       ],
       "metrics": {
-        "stars": 1093,
-        "forks": 163,
+        "stars": 1240,
+        "forks": 109,
         "language": "JavaScript",
-        "created_at": "2026-07-09T04:43:11Z",
-        "homepage": "https://video-editor.ai-creator.top/"
+        "created_at": "2026-06-25T09:45:29Z",
+        "homepage": "https://chatcut.io"
       },
-      "score": 81.6,
-      "why_cn": "开源方向：语音生成、视频编辑/理解；当前约 1,093 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "b5c7dd224fd3",
+      "score": 81.9,
+      "why_cn": "开源方向：语音生成、视频编辑/理解；当前约 1,240 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "f0905f64fa07",
       "title_cn": "",
       "summary_cn": "",
       "keywords_cn": [
@@ -713,18 +768,101 @@
         "video editor"
       ],
       "creative_cn": "可快速复刻一个「语音生成 + 视频编辑/理解」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "a6163aad3150375c",
+      "enrichment_fingerprint": "b067af24b37b51bf",
       "icon": "🧩",
       "product_name_cn": "",
       "company_cn": "",
       "what_is_it_cn": "",
       "resource_type_cn": "开源项目",
       "resource_links": {
-        "code": "https://github.com/MartinDelophy/ai-video-editor",
-        "project": "https://video-editor.ai-creator.top/"
+        "code": "https://github.com/ChatCut-Inc/agent-plugin",
+        "project": "https://chatcut.io"
       },
-      "first_seen_at": "2026-08-20",
-      "last_seen_at": "2026-12-28"
+      "first_seen_at": "2026-11-06",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "github",
+      "title": "imagine-art/OpenFal",
+      "url": "https://github.com/imagine-art/OpenFal",
+      "summary": "Open-source fal.ai alternative for exploring AI models, comparing outputs and building image, video and speech workflows. Run in your browser, pair ComfyUI or use your own API keys. Topics: ai-api, ai-gateway, ai-inference, audio-generation, byok, comfyui, fal, fal-ai, fal-alternative, generative-ai, image-generation, imagineart, model-serving, open-source, self-hosted, text-to-image, text-to-speech, text-to-video, video-generation, workflow-editor.",
+      "source": "GitHub",
+      "published_at": "2026-12-29T04:47:10Z",
+      "authors": [],
+      "tags": [
+        "speech_generation",
+        "video_generation"
+      ],
+      "metrics": {
+        "stars": 18,
+        "forks": 9,
+        "language": "JavaScript",
+        "created_at": "2026-12-26T10:56:15Z",
+        "homepage": "https://imagine-art.github.io/OpenFal/"
+      },
+      "score": 81.8,
+      "why_cn": "开源方向：语音生成、视频生成；当前约 18 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "7fab4a028652",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "text-to-speech",
+        "text-to-video"
+      ],
+      "creative_cn": "可快速复刻一个「语音生成 + 视频生成」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "d87c01655e8e2803",
+      "icon": "🧩",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "开发工具",
+      "resource_links": {
+        "code": "https://github.com/imagine-art/OpenFal",
+        "project": "https://imagine-art.github.io/OpenFal/"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "github",
+      "title": "swax/dub-anything",
+      "url": "https://github.com/swax/dub-anything",
+      "summary": "A tool that allows AI to direct the dubbing process, uses the original actor voices and does the audio generation on your local PC Topics: ai-dubbing, cuda, dubbing, indextts, local-ai, localization, omnivoice, python, speech-recognition, subtitles, text-to-speech, translation, video-dubbing, voice-cloning, whisper.",
+      "source": "GitHub",
+      "published_at": "2026-12-28T00:32:36Z",
+      "authors": [],
+      "tags": [
+        "audio_generation",
+        "speech_generation"
+      ],
+      "metrics": {
+        "stars": 110,
+        "forks": 12,
+        "language": "Python",
+        "created_at": "2026-10-07T04:04:04Z",
+        "homepage": ""
+      },
+      "score": 81.7,
+      "why_cn": "开源方向：音频/音效生成、语音生成；当前约 110 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "c116d392ad31",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "audio generation",
+        "text-to-speech"
+      ],
+      "creative_cn": "可快速复刻一个「音频/音效生成 + 语音生成」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "c468f0dbb94ebf13",
+      "icon": "🧩",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "开源项目",
+      "resource_links": {
+        "code": "https://github.com/swax/dub-anything"
+      },
+      "first_seen_at": "2026-10-16",
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
@@ -732,7 +870,7 @@
       "url": "https://github.com/doodersrage/castcut",
       "summary": "Free, open-source, local-first AI filmmaking workbench on ComfyUI. Keep one character consistent across every still and clip, plan a Short or write a script, direct each scene, keep a voice for talking clips, then cut, subtitle and finish the film in a built-in editor. Topics: ai-filmmaking, character-consistency, comfyui, image-generation, image-to-video, lip-sync, llm, local-first, nextjs, qwen-image, self-hosted, tauri, text-to-video, video-editor, video-generation, wan-video.",
       "source": "GitHub",
-      "published_at": "2026-12-28T02:06:07Z",
+      "published_at": "2026-12-29T03:39:34Z",
       "authors": [],
       "tags": [
         "creator_tools",
@@ -741,7 +879,7 @@
       ],
       "metrics": {
         "stars": 27,
-        "forks": 2,
+        "forks": 3,
         "language": "TypeScript",
         "created_at": "2026-07-17T23:07:07Z",
         "homepage": "https://doodersrage.github.io/castcut/"
@@ -770,52 +908,7 @@
         "project": "https://doodersrage.github.io/castcut/"
       },
       "first_seen_at": "2026-11-06",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "github",
-      "title": "lonecatone23/ComfyUI_LC_AV_nodes",
-      "url": "https://github.com/lonecatone23/ComfyUI_LC_AV_nodes",
-      "summary": "An audio/video suite for ComfyUI which includes the MiniMax H3 Showrunner: AI movies from a storyboard with consistent characters, voices and dialogue, lip sync, video extend, redo and character swap. Plus video load/save, audio cleanup, EQ and leveling. Topics: ai-video, audio-processing, comfyui, comfyui-custom-nodes, comfyui-nodes, image-to-video, lip-sync, minimax, minimax-h3, storyboard, text-to-speech, text-to-video.",
-      "source": "GitHub",
-      "published_at": "2026-12-28T01:49:16Z",
-      "authors": [],
-      "tags": [
-        "avatar_lipsync",
-        "video_generation",
-        "speech_generation"
-      ],
-      "metrics": {
-        "stars": 23,
-        "forks": 6,
-        "language": "Python",
-        "created_at": "2026-09-07T16:04:06Z",
-        "homepage": ""
-      },
-      "score": 81.1,
-      "why_cn": "开源方向：数字人/口型、视频生成、语音生成；当前约 23 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "d51d28730351",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "lip sync",
-        "lip-sync",
-        "text-to-video",
-        "image-to-video",
-        "text-to-speech"
-      ],
-      "creative_cn": "可快速复刻一个「数字人/口型 + 视频生成」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "54255785c2aa8656",
-      "icon": "🧩",
-      "product_name_cn": "",
-      "company_cn": "",
-      "what_is_it_cn": "",
-      "resource_type_cn": "开源项目",
-      "resource_links": {
-        "code": "https://github.com/lonecatone23/ComfyUI_LC_AV_nodes"
-      },
-      "first_seen_at": "2026-12-26",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
@@ -823,21 +916,21 @@
       "url": "https://github.com/everworld-games/EverWorld-Omni",
       "summary": "EverWorld-Omni 1.0 — one 33B model for four audio-video generation modes (T2VA · I2VA · FL2VA · REF2VA) Topics: audio-video-generation, comfyui, diffusion-models, image-to-video, lip-sync, minimax-h3, multimodal, sglang, text-to-video, video-generation, world-model.",
       "source": "GitHub",
-      "published_at": "2026-12-27T12:57:19Z",
+      "published_at": "2026-12-28T17:34:49Z",
       "authors": [],
       "tags": [
         "video_generation",
         "avatar_lipsync"
       ],
       "metrics": {
-        "stars": 25,
+        "stars": 28,
         "forks": 3,
         "language": "Python",
         "created_at": "2026-12-21T05:24:49Z",
         "homepage": "https://everworld.games/omni/"
       },
-      "score": 80.6,
-      "why_cn": "开源方向：视频生成、数字人/口型；当前约 25 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "score": 81.2,
+      "why_cn": "开源方向：视频生成、数字人/口型；当前约 28 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
       "item_id": "c2f5d5d9d65f",
       "title_cn": "",
       "summary_cn": "",
@@ -859,168 +952,131 @@
         "project": "https://everworld.games/omni/"
       },
       "first_seen_at": "2026-12-26",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
-      "title": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. Topics: agent, ai, chatgpt, deepseek, fine-tuning, gemma, image-generation, llama, llm, llms, openai, python, qwen, reinforcement-learning, self-hosted, stable-diffusion, text-to-speech, tts, ui, unsloth.",
+      "title": "MartinDelophy/ai-video-editor",
+      "url": "https://github.com/MartinDelophy/ai-video-editor",
+      "summary": "Open-source, local-first video editor where creators and AI agents edit the same real timeline. Topics: agent-skills, ai-music, ai-video-editor, ai-voiceover, automatic-captions, browser-ai, joyvasa, liveportrait, modelscope, onnx, pwa, react, talking-avatar, text-to-speech, video-editor, video-processing, video-restoration, webassembly, webcodecs, webgpu.",
       "source": "GitHub",
-      "published_at": "2026-12-28T03:00:58Z",
-      "authors": [],
-      "tags": [
-        "speech_generation"
-      ],
-      "metrics": {
-        "stars": 85477,
-        "forks": 8031,
-        "language": "Python",
-        "created_at": "2023-11-29T16:50:09Z",
-        "homepage": "https://unsloth.ai"
-      },
-      "score": 80.0,
-      "why_cn": "开源方向：语音生成；当前约 85,477 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "b01295803dfe",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "text-to-speech"
-      ],
-      "creative_cn": "可快速复刻一个「语音生成」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "56e745101eb969f3",
-      "icon": "🧩",
-      "product_name_cn": "",
-      "company_cn": "",
-      "what_is_it_cn": "",
-      "resource_type_cn": "开源项目",
-      "resource_links": {
-        "code": "https://github.com/unslothai/unsloth",
-        "project": "https://unsloth.ai"
-      },
-      "first_seen_at": "2026-08-18",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "github",
-      "title": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "summary": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. Topics: agent-skills, ai, ai-agents, ai-video, ai-video-editor, animation, claude-code, ffmpeg, gsap, html, html-to-video, mcp, motion-graphics, puppeteer, remotion-alternative, rendering, typescript, video-editing, video-editor, video-generation.",
-      "source": "GitHub",
-      "published_at": "2026-12-28T02:28:04Z",
-      "authors": [],
-      "tags": [
-        "video_editing"
-      ],
-      "metrics": {
-        "stars": 115078,
-        "forks": 11028,
-        "language": "TypeScript",
-        "created_at": "2026-03-10T01:51:06Z",
-        "homepage": "https://hyperframes.studio"
-      },
-      "score": 79.9,
-      "why_cn": "开源方向：视频编辑/理解；当前约 115,078 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "8898dc1fb352",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "video editor"
-      ],
-      "creative_cn": "可快速复刻一个「视频编辑/理解」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "faa7fe4b006b54a1",
-      "icon": "🧩",
-      "product_name_cn": "",
-      "company_cn": "",
-      "what_is_it_cn": "",
-      "resource_type_cn": "开源项目",
-      "resource_links": {
-        "code": "https://github.com/heygen-com/hyperframes",
-        "project": "https://hyperframes.studio"
-      },
-      "first_seen_at": "2026-11-23",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "github",
-      "title": "harry0703/MoneyPrinterTurbo",
-      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
-      "summary": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. Topics: ai-video-generator, content-creation, ffmpeg, instagram-reels, llm, python, short-video, subtitles, text-to-speech, tiktok, video-automation, video-workflow, workflow-automation, youtube-shorts.",
-      "source": "GitHub",
-      "published_at": "2026-12-28T02:27:05Z",
-      "authors": [],
-      "tags": [
-        "speech_generation"
-      ],
-      "metrics": {
-        "stars": 151084,
-        "forks": 24438,
-        "language": "Python",
-        "created_at": "2024-03-11T02:57:34Z",
-        "homepage": ""
-      },
-      "score": 79.9,
-      "why_cn": "开源方向：语音生成；当前约 151,084 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "ec9a31b73403",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "text-to-speech"
-      ],
-      "creative_cn": "可快速复刻一个「语音生成」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "e2f0847b84c35298",
-      "icon": "🧩",
-      "product_name_cn": "",
-      "company_cn": "",
-      "what_is_it_cn": "",
-      "resource_type_cn": "开源项目",
-      "resource_links": {
-        "code": "https://github.com/harry0703/MoneyPrinterTurbo"
-      },
-      "first_seen_at": "2026-08-18",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "github",
-      "title": "guaardvark/guaardvark",
-      "url": "https://github.com/guaardvark/guaardvark",
-      "summary": "Self-hosted AI studio on your own GPU: chat with your files (RAG), screen and browser agents, coding swarms, LoRA training, an MCP server for Claude Code and Cursor, and local video, image, music and voice generation. No telemetry. Topics: ai-agents, claude-code, claude-code-plugin, comfyui, computer-use, image-generation, local-ai, local-first, lora-training, mcp, mcp-server, multi-agent, music-generation, ollama, rag, self-hosted, text-to-speech, text-to-video, video-generation, voice-cloning.",
-      "source": "GitHub",
-      "published_at": "2026-12-28T02:04:09Z",
+      "published_at": "2026-12-28T23:28:50Z",
       "authors": [],
       "tags": [
         "speech_generation",
-        "video_generation"
+        "video_editing"
       ],
       "metrics": {
-        "stars": 439,
-        "forks": 80,
-        "language": "Python",
-        "created_at": "2026-03-11T04:47:45Z",
-        "homepage": "https://guaardvark.com"
+        "stars": 1094,
+        "forks": 165,
+        "language": "JavaScript",
+        "created_at": "2026-07-09T04:43:11Z",
+        "homepage": "https://video-editor.ai-creator.top/"
       },
-      "score": 79.8,
-      "why_cn": "开源方向：语音生成、视频生成；当前约 439 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "b3703a742647",
+      "score": 81.0,
+      "why_cn": "开源方向：语音生成、视频编辑/理解；当前约 1,094 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "b5c7dd224fd3",
       "title_cn": "",
       "summary_cn": "",
       "keywords_cn": [
         "text-to-speech",
-        "text-to-video"
+        "video editor"
       ],
-      "creative_cn": "可快速复刻一个「语音生成 + 视频生成」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "9c342283a17dbd4a",
+      "creative_cn": "可快速复刻一个「语音生成 + 视频编辑/理解」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "a6163aad3150375c",
       "icon": "🧩",
       "product_name_cn": "",
       "company_cn": "",
       "what_is_it_cn": "",
       "resource_type_cn": "开源项目",
       "resource_links": {
-        "code": "https://github.com/guaardvark/guaardvark",
-        "project": "https://guaardvark.com"
+        "code": "https://github.com/MartinDelophy/ai-video-editor",
+        "project": "https://video-editor.ai-creator.top/"
       },
-      "first_seen_at": "2026-10-10",
-      "last_seen_at": "2026-12-28"
+      "first_seen_at": "2026-08-20",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "github",
+      "title": "Dr-Beck/minimax-studio-lite",
+      "url": "https://github.com/Dr-Beck/minimax-studio-lite",
+      "summary": "Local AI video generator and video editor for Windows and NVIDIA GPUs. Make films with MiniMax H3 and ComfyUI, keep characters consistent, refine faces and edit individual shots. No node graphs to build. Independent project. Topics: ai-video, ai-video-editor, ai-video-generator, character-consistency, comfyui, generative-ai, image-to-video, local-ai, local-inference, lora, mcp, minimax, minimax-h3, nvidia, text-to-video, video-editing, video-editor, video-generation, video-to-video, windows.",
+      "source": "GitHub",
+      "published_at": "2026-12-28T22:23:01Z",
+      "authors": [],
+      "tags": [
+        "video_generation",
+        "video_editing"
+      ],
+      "metrics": {
+        "stars": 18,
+        "forks": 3,
+        "language": "Python",
+        "created_at": "2026-12-04T14:11:17Z",
+        "homepage": ""
+      },
+      "score": 81.0,
+      "why_cn": "开源方向：视频生成、视频编辑/理解；当前约 18 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "37775cab5565",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "text-to-video",
+        "image-to-video",
+        "video editor"
+      ],
+      "creative_cn": "可快速复刻一个「视频生成 + 视频编辑/理解」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "efc069ca41c97664",
+      "icon": "🧩",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "开源项目",
+      "resource_links": {
+        "code": "https://github.com/Dr-Beck/minimax-studio-lite"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "github",
+      "title": "ACAne0320/Tomoru",
+      "url": "https://github.com/ACAne0320/Tomoru",
+      "summary": "Live bilingual subtitles for anything your computer plays: videos, streams, games and meetings. Windows, macOS and Linux, running locally or in the cloud. Topics: asr, bilingual-subtitles, japanese, linux, live-captions, live-subtitles, live-translation, macos, mygo, real-time-translation, speech-recognition, speech-to-text, subtitle-overlay, subtitle-translation, subtitles, translate, windows.",
+      "source": "GitHub",
+      "published_at": "2026-12-29T03:32:00Z",
+      "authors": [],
+      "tags": [
+        "speech_understanding"
+      ],
+      "metrics": {
+        "stars": 731,
+        "forks": 44,
+        "language": "Go",
+        "created_at": "2026-10-31T16:20:56Z",
+        "homepage": "https://tomoru.acane.dev"
+      },
+      "score": 80.7,
+      "why_cn": "开源方向：语音理解；当前约 731 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "a6d881ac6018",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "speech-to-text"
+      ],
+      "creative_cn": "可快速复刻一个「语音理解」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "7c2c00d8598181c5",
+      "icon": "🧩",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "开源项目",
+      "resource_links": {
+        "code": "https://github.com/ACAne0320/Tomoru",
+        "project": "https://tomoru.acane.dev"
+      },
+      "first_seen_at": "2026-11-25",
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
@@ -1028,21 +1084,21 @@
       "url": "https://github.com/mrbizarro/Phosphene",
       "summary": "Phosphene is a free, open-source Mac app for making AI videos, pictures, speech and songs offline. Run LTX-2.5 and MiniMax H3 (Hailuo) locally on Apple Silicon: text-to-video and image-to-video with sound, lip-sync, character LoRA training. Mac app or Pinokio. No cloud, no API key, no NVIDIA GPU. Works with Claude Code, Codex and any MCP agent. Topics: ai-filmmaking, ai-video, ai-video-generator, apple-silicon, hailuo, image-to-video, lip-sync, local-ai, lora-training, ltx-2, ltx-2-5, ltx-video, macos, minimax-h3, mlx, music-generation, offline-ai, pinokio, text-to-video, video-generation.",
       "source": "GitHub",
-      "published_at": "2026-12-27T16:55:39Z",
+      "published_at": "2026-12-28T23:35:06Z",
       "authors": [],
       "tags": [
         "video_generation",
         "avatar_lipsync"
       ],
       "metrics": {
-        "stars": 813,
+        "stars": 820,
         "forks": 88,
         "language": "Python",
         "created_at": "2026-04-29T11:59:51Z",
         "homepage": "https://phosphene.video/"
       },
-      "score": 79.8,
-      "why_cn": "开源方向：视频生成、数字人/口型；当前约 813 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "score": 80.5,
+      "why_cn": "开源方向：视频生成、数字人/口型；当前约 820 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
       "item_id": "126029cd0666",
       "title_cn": "",
       "summary_cn": "",
@@ -1063,214 +1119,248 @@
         "project": "https://phosphene.video/"
       },
       "first_seen_at": "2026-10-30",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "github",
-      "title": "modelscope/FunASR",
-      "url": "https://github.com/modelscope/FunASR",
-      "summary": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving. Topics: asr, audio, chinese, emotion-recognition, funasr, mcp-server, multilingual-asr, openai-compatible-api, paraformer, punctuation, pytorch, real-time-asr, speaker-diarization, speech-recognition, speech-to-text, streaming-asr, transcription, vllm, voice-activity-detection, whisper-alternative.",
+      "title": "QwenAudio/Fun-ASR",
+      "url": "https://github.com/QwenAudio/Fun-ASR",
+      "summary": "Fun-ASR speech recognition models, with native Hugging Face Transformers support for Fun-ASR-Nano and separate FunASR, vLLM and llama.cpp deployment paths. Topics: 31-languages, asr, audio-language-model, chinese-dialects, fun-asr, fun-asr-nano, funasr, gguf, llama-cpp, llm-asr, multilingual-asr, on-device, pytorch, real-time-asr, speaker-diarization, speech-recognition, speech-to-text, transcription, transformers, whisper-alternative.",
       "source": "GitHub",
-      "published_at": "2026-12-28T02:32:31Z",
+      "published_at": "2026-12-29T03:12:57Z",
       "authors": [],
       "tags": [
         "speech_understanding"
       ],
       "metrics": {
-        "stars": 21486,
-        "forks": 2216,
-        "language": "Python",
-        "created_at": "2022-11-24T02:28:11Z",
-        "homepage": "https://www.funasr.com/"
+        "stars": 1650,
+        "forks": 170,
+        "language": "C",
+        "created_at": "2025-12-15T01:46:48Z",
+        "homepage": "https://huggingface.co/spaces/FunAudioLLM/Fun-ASR-Nano"
       },
-      "score": 79.4,
-      "why_cn": "开源方向：语音理解；当前约 21,486 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "cfc63700b750",
+      "score": 80.3,
+      "why_cn": "开源方向：语音理解；当前约 1,650 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "d2d550446082",
       "title_cn": "",
       "summary_cn": "",
       "keywords_cn": [
         "speech recognition",
-        "speech-to-text",
-        "speaker diarization"
-      ],
-      "creative_cn": "可快速复刻一个「语音理解」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "df14f9fe070c2de9",
-      "icon": "🧩",
-      "product_name_cn": "",
-      "company_cn": "",
-      "what_is_it_cn": "",
-      "resource_type_cn": "工具 / 框架",
-      "resource_links": {
-        "code": "https://github.com/modelscope/FunASR",
-        "project": "https://www.funasr.com/"
-      },
-      "first_seen_at": "2026-08-28",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "github",
-      "title": "MachHongHai/HaizFlow",
-      "url": "https://github.com/MachHongHai/HaizFlow",
-      "summary": "Free Windows desktop app for AI video translation, subtitles and dubbing, with local CPU/GPU models, voice cloning, batch processing and video downloads. Topics: batch-processing, ffmpeg, gemini, local-ai, pyside6, python, speaker-diarization, speech-to-text, subtitle-editor, subtitles, text-to-speech, video-downloader, video-dubbing, video-translation, vietnamese, voice-cloning, whisper, windows.",
-      "source": "GitHub",
-      "published_at": "2026-12-25T19:43:35Z",
-      "authors": [],
-      "tags": [
-        "speech_generation",
-        "speech_understanding",
-        "video_editing"
-      ],
-      "metrics": {
-        "stars": 250,
-        "forks": 99,
-        "language": "Python",
-        "created_at": "2026-07-06T20:01:11Z",
-        "homepage": "https://haizflow.pages.dev/"
-      },
-      "score": 78.9,
-      "why_cn": "开源方向：语音生成、语音理解、视频编辑/理解；当前约 250 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "8ef44bcdd58b",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "text-to-speech",
-        "voice cloning",
-        "speech-to-text",
-        "video translation"
-      ],
-      "creative_cn": "可快速复刻一个「语音生成 + 语音理解」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "9fbf2055c2093f60",
-      "icon": "🧩",
-      "product_name_cn": "",
-      "company_cn": "",
-      "what_is_it_cn": "",
-      "resource_type_cn": "开源项目",
-      "resource_links": {
-        "code": "https://github.com/MachHongHai/HaizFlow",
-        "project": "https://haizflow.pages.dev/"
-      },
-      "first_seen_at": "2026-10-24",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "github",
-      "title": "facefusion/facefusion",
-      "url": "https://github.com/facefusion/facefusion",
-      "summary": "Industry leading face manipulation platform Topics: ai, deep-fake, deepfake, face-swap, faceswap, lip-sync, lipsync.",
-      "source": "GitHub",
-      "published_at": "2026-12-27T17:45:23Z",
-      "authors": [],
-      "tags": [
-        "avatar_lipsync"
-      ],
-      "metrics": {
-        "stars": 31323,
-        "forks": 5141,
-        "language": "Python",
-        "created_at": "2023-08-17T19:59:55Z",
-        "homepage": "https://facefusion.io"
-      },
-      "score": 78.8,
-      "why_cn": "开源方向：数字人/口型；当前约 31,323 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "755a8636d575",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "lip-sync"
-      ],
-      "creative_cn": "可快速复刻一个「数字人/口型」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "1e719ac9b23703fc",
-      "icon": "🧩",
-      "product_name_cn": "",
-      "company_cn": "",
-      "what_is_it_cn": "",
-      "resource_type_cn": "工具 / 框架",
-      "resource_links": {
-        "code": "https://github.com/facefusion/facefusion",
-        "project": "https://facefusion.io"
-      },
-      "first_seen_at": "2026-08-20",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "github",
-      "title": "doorlessai/stickman-video-director",
-      "url": "https://github.com/doorlessai/stickman-video-director",
-      "summary": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT). Topics: agent-skills, ai-animation-generator, ai-video-production, animation, claude-code, claude-skills, codex-skill, content-creation, creator-tools, explainer-video, faceless-youtube, generative-ai, stick-figure, stickman, storytelling, text-to-video, tiktok, video-generation, youtube-automation, youtube-shorts.",
-      "source": "GitHub",
-      "published_at": "2026-12-28T02:42:13Z",
-      "authors": [],
-      "tags": [
-        "video_generation"
-      ],
-      "metrics": {
-        "stars": 14867,
-        "forks": 2420,
-        "language": "Python",
-        "created_at": "2026-08-03T07:44:33Z",
-        "homepage": "https://doorlessai.github.io/stickman-video-director/"
-      },
-      "score": 78.7,
-      "why_cn": "开源方向：视频生成；当前约 14,867 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "c1fbecea4f66",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "text-to-video"
-      ],
-      "creative_cn": "可快速复刻一个「视频生成」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "7c923aa06ae80808",
-      "icon": "🧩",
-      "product_name_cn": "",
-      "company_cn": "",
-      "what_is_it_cn": "",
-      "resource_type_cn": "开源项目",
-      "resource_links": {
-        "code": "https://github.com/doorlessai/stickman-video-director",
-        "project": "https://doorlessai.github.io/stickman-video-director/"
-      },
-      "first_seen_at": "2026-12-24",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "github",
-      "title": "anomalyco/hex",
-      "url": "https://github.com/anomalyco/hex",
-      "summary": "Local voice dictation for mac, windows and linux Topics: dictation, linux, local-first, macos, mcp, meeting-transcription, offline, open-source, parakeet, rust, speech-recognition, speech-to-text, voice-control, voice-dictation, whisper.",
-      "source": "GitHub",
-      "published_at": "2026-12-28T02:46:21Z",
-      "authors": [],
-      "tags": [
-        "speech_understanding"
-      ],
-      "metrics": {
-        "stars": 12171,
-        "forks": 963,
-        "language": "Rust",
-        "created_at": "2026-07-17T23:48:56Z",
-        "homepage": "https://anoma.ly/hex"
-      },
-      "score": 78.4,
-      "why_cn": "开源方向：语音理解；当前约 12,171 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
-      "item_id": "0f4537518a87",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
         "speech-to-text"
       ],
       "creative_cn": "可快速复刻一个「语音理解」最小工作流，并记录部署成本、速度与可控参数。",
-      "enrichment_fingerprint": "e9e0ef2aa099f15a",
+      "enrichment_fingerprint": "4eb9c9a486c63372",
       "icon": "🧩",
       "product_name_cn": "",
       "company_cn": "",
       "what_is_it_cn": "",
       "resource_type_cn": "开源项目",
       "resource_links": {
-        "code": "https://github.com/anomalyco/hex",
-        "project": "https://anoma.ly/hex"
+        "code": "https://github.com/QwenAudio/Fun-ASR",
+        "demo": "https://huggingface.co/spaces/FunAudioLLM/Fun-ASR-Nano"
       },
-      "first_seen_at": "2026-09-05",
-      "last_seen_at": "2026-12-28"
+      "first_seen_at": "2026-09-02",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "github",
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "summary": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. Topics: agent-skills, ai, ai-agents, ai-video, ai-video-editor, animation, claude-code, ffmpeg, gsap, html, html-to-video, mcp, motion-graphics, puppeteer, remotion-alternative, rendering, typescript, video-editing, video-editor, video-generation.",
+      "source": "GitHub",
+      "published_at": "2026-12-29T04:47:15Z",
+      "authors": [],
+      "tags": [
+        "video_editing"
+      ],
+      "metrics": {
+        "stars": 115789,
+        "forks": 11167,
+        "language": "TypeScript",
+        "created_at": "2026-03-10T01:51:06Z",
+        "homepage": "https://hyperframes.studio"
+      },
+      "score": 80.0,
+      "why_cn": "开源方向：视频编辑/理解；当前约 115,789 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "8898dc1fb352",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "video editor"
+      ],
+      "creative_cn": "可快速复刻一个「视频编辑/理解」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "faa7fe4b006b54a1",
+      "icon": "🧩",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "开源项目",
+      "resource_links": {
+        "code": "https://github.com/heygen-com/hyperframes",
+        "project": "https://hyperframes.studio"
+      },
+      "first_seen_at": "2026-11-23",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "github",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. Topics: agent, ai, chatgpt, deepseek, fine-tuning, gemma, image-generation, llama, llm, llms, openai, python, qwen, reinforcement-learning, self-hosted, stable-diffusion, text-to-speech, tts, ui, unsloth.",
+      "source": "GitHub",
+      "published_at": "2026-12-29T04:44:50Z",
+      "authors": [],
+      "tags": [
+        "speech_generation"
+      ],
+      "metrics": {
+        "stars": 85641,
+        "forks": 8036,
+        "language": "Python",
+        "created_at": "2023-11-29T16:50:09Z",
+        "homepage": "https://unsloth.ai"
+      },
+      "score": 80.0,
+      "why_cn": "开源方向：语音生成；当前约 85,641 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "b01295803dfe",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "text-to-speech"
+      ],
+      "creative_cn": "可快速复刻一个「语音生成」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "56e745101eb969f3",
+      "icon": "🧩",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "开源项目",
+      "resource_links": {
+        "code": "https://github.com/unslothai/unsloth",
+        "project": "https://unsloth.ai"
+      },
+      "first_seen_at": "2026-08-18",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "github",
+      "title": "diodiogod/TTS-Audio-Suite",
+      "url": "https://github.com/diodiogod/TTS-Audio-Suite",
+      "summary": "A ComfyUI custom node integration for local multi-engine multi-language Text-to-Speech and Voice Conversion. Supports: RVC, Echo-TTS, Qwen3-TTS, Cozy Voice 3, Step Audio EditX, IndexTTS-2, Chatterbox (classic and multilingual), F5-TTS, Higgs Audio 2, 3, and VibeVoice with unlimited text length, SRT timing, Character support, and many audio tools Topics: ai-audio, audio, audio-editing, audio-generation, audio-processing, chatterbox, comfyui, cozy-voice-3, echo-tts, f5, f5-tts, higgs-audio, indextts-2, qwen3-tts, rvc, text-to-speech, tts, vibevoice, voice-cloning, voice-conversion.",
+      "source": "GitHub",
+      "published_at": "2026-12-28T12:47:18Z",
+      "authors": [],
+      "tags": [
+        "speech_editing",
+        "speech_generation"
+      ],
+      "metrics": {
+        "stars": 1321,
+        "forks": 170,
+        "language": "Python",
+        "created_at": "2025-08-06T19:33:01Z",
+        "homepage": ""
+      },
+      "score": 80.0,
+      "why_cn": "开源方向：语音编辑/转换、语音生成；当前约 1,321 Stars，可优先判断许可证、推理显存和 Demo 完整度。",
+      "item_id": "a3d1817a2d6b",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "voice conversion",
+        "text-to-speech"
+      ],
+      "creative_cn": "可快速复刻一个「语音编辑/转换 + 语音生成」最小工作流，并记录部署成本、速度与可控参数。",
+      "enrichment_fingerprint": "03e3b4b341cc609d",
+      "icon": "🧩",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "开源项目",
+      "resource_links": {
+        "code": "https://github.com/diodiogod/TTS-Audio-Suite"
+      },
+      "first_seen_at": "2026-08-19",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "paper",
+      "title": "LTX2.5-SVS: Toward Streaming Joint Singing and Video Generation",
+      "url": "https://arxiv.org/abs/2612.42539v1",
+      "summary": "We present LTX2.5-SVS, to our knowledge the first model that jointly generates singing voice and video, and does so as a streaming generator. Our system is built from a bidirectional 22B audio-video diffusion foundation through a three-stage pipeline: (1) singing-voice synthesis (SVS) capability training on the bidirectional foundation, injecting lyric, melody, and singer-timbre conditioning; (2) block-causal adaptation, which converts the bidirectional model into a dual-stream, block-causal generator trained by teacher forcing with closed-loop error recycling; and (3) distribution-matching distillation (DMD) with self-forcing that compresses the block-causal generator to few denoising steps per block while preserving singing-driven lip sync. Trained on short (~5 s) clips, the block-causal generator produces minute- level audio-video, several times its training horizon, in a single autoregressive rollout. We evaluate the generated singing voice and video separately.",
+      "source": "arXiv",
+      "published_at": "2026-12-26T05:04:04Z",
+      "authors": [
+        "Gaobin Yang",
+        "YingJie Sun",
+        "Zhihao Lai"
+      ],
+      "tags": [
+        "video_generation",
+        "avatar_lipsync",
+        "music"
+      ],
+      "metrics": {},
+      "score": 69.0,
+      "why_cn": "研究方向：视频生成、数字人/口型、音乐智能。建议重点查看方法创新、数据集与客观/主观评测设置。",
+      "item_id": "202888c99b24",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "video generation",
+        "video diffusion",
+        "lip sync",
+        "singing voice"
+      ],
+      "creative_cn": "可尝试把「视频生成 + 数字人/口型」方法做成可交互 Demo，对比原始输入、生成结果和失败样例。",
+      "enrichment_fingerprint": "881bd32a493e200a",
+      "icon": "📄",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "模型 / 方法",
+      "resource_links": {
+        "paper": "https://arxiv.org/abs/2612.42539v1",
+        "hf_paper": "https://huggingface.co/papers/2612.42539"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "product",
+      "title": "naicoi/ltx25-image-audio-to-video",
+      "url": "https://huggingface.co/spaces/naicoi/ltx25-image-audio-to-video",
+      "summary": "Animate one image to a video driven by your audio Tags: gradio, mcp-server, region:us.",
+      "source": "Hugging Face Spaces",
+      "published_at": "2026-12-28T08:49:01Z",
+      "authors": [],
+      "tags": [
+        "multimodal_creation"
+      ],
+      "metrics": {
+        "likes": 24,
+        "sdk": "gradio"
+      },
+      "score": 63.5,
+      "why_cn": "产品方向：跨模态创作。已有可直接体验的 Demo；建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
+      "item_id": "21120c1828d9",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "audio-to-video"
+      ],
+      "creative_cn": "可拆解其「跨模态创作」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
+      "enrichment_fingerprint": "2d55f9a76e9727ae",
+      "icon": "✨",
+      "product_name_cn": "LTX-2.5 Image + Audio to Video",
+      "company_cn": "naicoi",
+      "what_is_it_cn": "一个可直接在线体验的 Hugging Face Space，可进入页面验证输入、输出与运行状态。",
+      "resource_type_cn": "可运行 Demo",
+      "resource_links": {
+        "demo": "https://huggingface.co/spaces/naicoi/ltx25-image-audio-to-video"
+      },
+      "first_seen_at": "2026-12-08",
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "product",
@@ -1287,7 +1377,7 @@
         "likes": 10,
         "sdk": "gradio"
       },
-      "score": 65.0,
+      "score": 61.8,
       "why_cn": "产品方向：语音理解。已有可直接体验的 Demo；建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
       "item_id": "8e4dbdcdafed",
       "title_cn": "",
@@ -1306,7 +1396,7 @@
         "demo": "https://huggingface.co/spaces/bofenghuang/speech-to-text"
       },
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "product",
@@ -1323,7 +1413,7 @@
         "likes": 6,
         "sdk": "gradio"
       },
-      "score": 64.4,
+      "score": 61.1,
       "why_cn": "产品方向：语音理解。已有可直接体验的 Demo；建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
       "item_id": "2de8ae784bdb",
       "title_cn": "",
@@ -1342,7 +1432,7 @@
         "demo": "https://huggingface.co/spaces/piyazon/Uyghur-ASR-Speech-to-Text"
       },
       "first_seen_at": "2026-12-19",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "product",
@@ -1359,7 +1449,7 @@
         "likes": 13,
         "sdk": "gradio"
       },
-      "score": 64.4,
+      "score": 61.1,
       "why_cn": "产品方向：语音生成。已有可直接体验的 Demo；建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
       "item_id": "6521b98ec570",
       "title_cn": "",
@@ -1379,7 +1469,7 @@
         "demo": "https://huggingface.co/spaces/piyazon/Uyghur-TTS-Text-To-Speech"
       },
       "first_seen_at": "2026-12-23",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "product",
@@ -1393,10 +1483,10 @@
         "video_generation"
       ],
       "metrics": {
-        "likes": 3,
+        "likes": 4,
         "sdk": "gradio"
       },
-      "score": 64.0,
+      "score": 60.8,
       "why_cn": "产品方向：视频生成。已有可直接体验的 Demo；建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
       "item_id": "6c3c84c16cb5",
       "title_cn": "",
@@ -1416,43 +1506,74 @@
         "demo": "https://huggingface.co/spaces/Cup7/Wan-2.2-14B-Image-to-Video-Lightning-Duplicate"
       },
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "product",
-      "title": "naicoi/ltx25-image-audio-to-video",
-      "url": "https://huggingface.co/spaces/naicoi/ltx25-image-audio-to-video",
-      "summary": "Animate one image to a video driven by your audio Tags: gradio, mcp-server, region:us.",
-      "source": "Hugging Face Spaces",
-      "published_at": "2026-12-27T01:06:01Z",
+      "title": "Bandicut 2027 Adds AI-Powered Video Editing and Auto Captions",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTBSaGxCZlc4SUFySTAzZW5mR3hkb2M3ZHZXNFktT0wtVm9CcWROWUM5RFAwcG9QR0ZIYnVaUFZLUGpHYjhhU3oyZEZPM0EtN2MtV2lGcGhsTnVVejJQM1NualZaV0dBZlV3Y2s5Y1dvMmlEUlRXd2NaWFpXOHFEOHU5MndDbzIyR1FrNHNQcVM2TjgxcWliRlpzdjI1ejFfT0xNcnlJMTU4Wk5yRFpYZGdJazkyNFho?oc=5",
+      "summary": "Bandicut 2027 Adds AI-Powered Video Editing and Auto Captions El Paso Times",
+      "source": "El Paso Times",
+      "published_at": "2026-12-28T18:13:04Z",
       "authors": [],
       "tags": [
-        "multimodal_creation"
+        "video_editing"
       ],
-      "metrics": {
-        "likes": 24,
-        "sdk": "gradio"
-      },
-      "score": 62.8,
-      "why_cn": "产品方向：跨模态创作。已有可直接体验的 Demo；建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
-      "item_id": "21120c1828d9",
+      "metrics": {},
+      "score": 58.7,
+      "why_cn": "产品方向：视频编辑/理解。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
+      "item_id": "23de862705d8",
       "title_cn": "",
       "summary_cn": "",
       "keywords_cn": [
-        "audio-to-video"
+        "video editing"
       ],
-      "creative_cn": "可拆解其「跨模态创作」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
-      "enrichment_fingerprint": "2d55f9a76e9727ae",
-      "icon": "✨",
-      "product_name_cn": "LTX-2.5 Image + Audio to Video",
-      "company_cn": "naicoi",
-      "what_is_it_cn": "一个可直接在线体验的 Hugging Face Space，可进入页面验证输入、输出与运行状态。",
-      "resource_type_cn": "可运行 Demo",
+      "creative_cn": "可拆解其「视频编辑/理解」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
+      "enrichment_fingerprint": "672846e5e9828f24",
+      "icon": "✂️",
+      "product_name_cn": "Bandicut 2027 Adds AI-Powered Video Editing and Auto Captions",
+      "company_cn": "El Paso Times",
+      "what_is_it_cn": "一项围绕视频编辑/理解的产品、功能更新或创意工具，具体开放范围以原文为准。",
+      "resource_type_cn": "产品 / 功能",
       "resource_links": {
-        "demo": "https://huggingface.co/spaces/naicoi/ltx25-image-audio-to-video"
+        "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTBSaGxCZlc4SUFySTAzZW5mR3hkb2M3ZHZXNFktT0wtVm9CcWROWUM5RFAwcG9QR0ZIYnVaUFZLUGpHYjhhU3oyZEZPM0EtN2MtV2lGcGhsTnVVejJQM1NualZaV0dBZlV3Y2s5Y1dvMmlEUlRXd2NaWFpXOHFEOHU5MndDbzIyR1FrNHNQcVM2TjgxcWliRlpzdjI1ejFfT0xNcnlJMTU4Wk5yRFpYZGdJazkyNFho?oc=5"
       },
-      "first_seen_at": "2026-12-08",
-      "last_seen_at": "2026-12-28"
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "product",
+      "title": "AI filmmaking in Nigeria: what it costs and who it affects",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeVJtTXkxRGRBYWxwdUZ1VVNaUFk1YWg5MEljOWFVUmdZUk1zSE1hZXNNMk96RFI0b0tLeF9lVUNFUUpkaW1GRXVWbmtrWndaS1JwNFdSZjZSam9mVGNTdkFLRDNzckg3TDlpbEpQbTdyUFZwNmN6VlZmNVdELU55dF9mYXlsVERnVzI3Tkl1VllFanlYMDdtTG9GY2FPbUpULUNpOG1iWi1PWWh6MTdzNjBhRkl4bGVWakRDTVJmcGFueWcyOWlUVW5R?oc=5",
+      "summary": "AI filmmaking in Nigeria: what it costs and who it affects TheRadar",
+      "source": "TheRadar",
+      "published_at": "2026-12-28T16:00:01Z",
+      "authors": [],
+      "tags": [
+        "creator_tools"
+      ],
+      "metrics": {},
+      "score": 58.4,
+      "why_cn": "产品方向：创作者工具。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
+      "item_id": "0ee0f888a010",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "ai filmmaking",
+        "ai film"
+      ],
+      "creative_cn": "可拆解其「创作者工具」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
+      "enrichment_fingerprint": "9bb94fd0003836a2",
+      "icon": "🛠️",
+      "product_name_cn": "AI filmmaking in Nigeria: what it costs and who it affects",
+      "company_cn": "TheRadar",
+      "what_is_it_cn": "一项围绕创作者工具的产品、功能更新或创意工具，具体开放范围以原文为准。",
+      "resource_type_cn": "产品 / 功能",
+      "resource_links": {
+        "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeVJtTXkxRGRBYWxwdUZ1VVNaUFk1YWg5MEljOWFVUmdZUk1zSE1hZXNNMk96RFI0b0tLeF9lVUNFUUpkaW1GRXVWbmtrWndaS1JwNFdSZjZSam9mVGNTdkFLRDNzckg3TDlpbEpQbTdyUFZwNmN6VlZmNVdELU55dF9mYXlsVERnVzI3Tkl1VllFanlYMDdtTG9GY2FPbUpULUNpOG1iWi1PWWh6MTdzNjBhRkl4bGVWakRDTVJmcGFueWcyOWlUVW5R?oc=5"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "product",
@@ -1466,10 +1587,10 @@
         "video_generation"
       ],
       "metrics": {
-        "likes": 22,
+        "likes": 26,
         "sdk": "static"
       },
-      "score": 61.4,
+      "score": 58.1,
       "why_cn": "产品方向：视频生成。已有可直接体验的 Demo；建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
       "item_id": "3de8ec0e357e",
       "title_cn": "",
@@ -1488,7 +1609,7 @@
         "demo": "https://huggingface.co/spaces/auctmartsfairing/uncensored-image-to-video-alchemist"
       },
       "first_seen_at": "2026-12-27",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "product",
@@ -1502,10 +1623,10 @@
         "video_generation"
       ],
       "metrics": {
-        "likes": 20,
+        "likes": 21,
         "sdk": "static"
       },
-      "score": 61.3,
+      "score": 58.1,
       "why_cn": "产品方向：视频生成。已有可直接体验的 Demo；建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
       "item_id": "6f9ceb3109d9",
       "title_cn": "",
@@ -1524,7 +1645,73 @@
         "demo": "https://huggingface.co/spaces/Aaster/uncensored-image-to-video-alchemist"
       },
       "first_seen_at": "2026-12-27",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "product",
+      "title": "Mureka 9.6 Song Streaming (Alternate Route) (Text to Audio) API on fal",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vY21WZjhieFdyUXcxLXdQdDMxS0pnbW9wQVRnSlozRE1SZTUyeUdFaTJRdDF4NmJjQVFySmdQcVF2YWZLbzFSNlZVc0syS0ZjNWc?oc=5",
+      "summary": "Mureka 9.6 Song Streaming (Alternate Route) (Text to Audio) API on fal Fal.ai",
+      "source": "Fal.ai",
+      "published_at": "2026-12-28T13:03:06Z",
+      "authors": [],
+      "tags": [
+        "audio_generation"
+      ],
+      "metrics": {},
+      "score": 58.0,
+      "why_cn": "产品方向：音频/音效生成。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
+      "item_id": "9a004a5450da",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "text to audio"
+      ],
+      "creative_cn": "可拆解其「音频/音效生成」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
+      "enrichment_fingerprint": "a0905efbd1553be4",
+      "icon": "🔊",
+      "product_name_cn": "Mureka 9.6 Song Streaming (Alternate Route) (Text to Audio) API on fal",
+      "company_cn": "Fal.ai",
+      "what_is_it_cn": "一项围绕音频/音效生成的产品、功能更新或创意工具，具体开放范围以原文为准。",
+      "resource_type_cn": "产品 / 功能",
+      "resource_links": {
+        "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vY21WZjhieFdyUXcxLXdQdDMxS0pnbW9wQVRnSlozRE1SZTUyeUdFaTJRdDF4NmJjQVFySmdQcVF2YWZLbzFSNlZVc0syS0ZjNWc?oc=5"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "product",
+      "title": "HappyWan Prime US Image to Video MCP setup",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9za1dSaUdLb2NOSTJmX1AwVUNnMFN5akZycEdFWnZ3bkFXNm9fRjIteEYzeURaNVZ4WS1GbFFzSnVCQkEyN1hOTnZLMzZZYzRicU1iZkZwTm1nUkt4T29LOE96RFJpd3Bta2k2d25PN3VoOVh0ZXc?oc=5",
+      "summary": "HappyWan Prime US Image to Video MCP setup Fal.ai",
+      "source": "Fal.ai",
+      "published_at": "2026-12-28T11:29:58Z",
+      "authors": [],
+      "tags": [
+        "video_generation"
+      ],
+      "metrics": {},
+      "score": 57.8,
+      "why_cn": "产品方向：视频生成。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
+      "item_id": "f9eba474b6e0",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "image to video"
+      ],
+      "creative_cn": "可拆解其「视频生成」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
+      "enrichment_fingerprint": "16e5300e72e948f1",
+      "icon": "🎬",
+      "product_name_cn": "HappyWan Prime US Image to Video MCP setup",
+      "company_cn": "Fal.ai",
+      "what_is_it_cn": "一项围绕视频生成的产品、功能更新或创意工具，具体开放范围以原文为准。",
+      "resource_type_cn": "产品 / 功能",
+      "resource_links": {
+        "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9za1dSaUdLb2NOSTJmX1AwVUNnMFN5akZycEdFWnZ3bkFXNm9fRjIteEYzeURaNVZ4WS1GbFFzSnVCQkEyN1hOTnZLMzZZYzRicU1iZkZwTm1nUkt4T29LOE96RFJpd3Bta2k2d25PN3VoOVh0ZXc?oc=5"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "product",
@@ -1541,7 +1728,7 @@
         "likes": 18,
         "sdk": "static"
       },
-      "score": 60.6,
+      "score": 57.4,
       "why_cn": "产品方向：视频生成。已有可直接体验的 Demo；建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
       "item_id": "44af7ce45cda",
       "title_cn": "",
@@ -1560,7 +1747,224 @@
         "demo": "https://huggingface.co/spaces/SaberMharesh/uncensored-image-to-video-alchemist"
       },
       "first_seen_at": "2026-12-27",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "product",
+      "title": "Flova Launches Koda, an AI Video Editor for Creating Professional Visual Effects Without Opening After Effects",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNSG5HVzAwcnJBdEMtZjU0bkhYRVgzTllGYmxnUEttTFZKRWVXX1VuY1NiNUZPN2JqbUpsMXpFR3R0WnVEV01yWXB0MjdEYlRoZU1fbnJEcW43NjZiOE9uZldPZ2dYbmFyYnNmb2J1c0l6SWJXUTBtbEFWSGlCOWxGSHRwWU9QcWlqM0ZCejJMeFBaTUFfY0xBbUYtN2NPcDdsNzF1UTZzckU5R0tlR2s0dktJUUQzUEw1ZmloR0l4bHRmTTJualU2VUdaNGRTV3JZMzRrWGI4elowSWg3aHNpajRFczVlcHc3U2diUnctVjBmSWltQzdscHNuT3hWZGdLVk51dVhjdDlBanc1dHc?oc=5",
+      "summary": "Flova Launches Koda, an AI Video Editor for Creating Professional Visual Effects Without Opening After Effects GlobeNewswire",
+      "source": "GlobeNewswire",
+      "published_at": "2026-12-28T06:31:20Z",
+      "authors": [],
+      "tags": [
+        "video_editing"
+      ],
+      "metrics": {},
+      "score": 57.2,
+      "why_cn": "产品方向：视频编辑/理解。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
+      "item_id": "bffd688e5915",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "video editor"
+      ],
+      "creative_cn": "可拆解其「视频编辑/理解」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
+      "enrichment_fingerprint": "28df840f4161a2ee",
+      "icon": "✂️",
+      "product_name_cn": "Flova Launches Koda, an AI Video Editor for Creating Professional Visual Effects Without Opening After Effects",
+      "company_cn": "GlobeNewswire",
+      "what_is_it_cn": "一项围绕视频编辑/理解的产品、功能更新或创意工具，具体开放范围以原文为准。",
+      "resource_type_cn": "产品 / 功能",
+      "resource_links": {
+        "source": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNSG5HVzAwcnJBdEMtZjU0bkhYRVgzTllGYmxnUEttTFZKRWVXX1VuY1NiNUZPN2JqbUpsMXpFR3R0WnVEV01yWXB0MjdEYlRoZU1fbnJEcW43NjZiOE9uZldPZ2dYbmFyYnNmb2J1c0l6SWJXUTBtbEFWSGlCOWxGSHRwWU9QcWlqM0ZCejJMeFBaTUFfY0xBbUYtN2NPcDdsNzF1UTZzckU5R0tlR2s0dktJUUQzUEw1ZmloR0l4bHRmTTJualU2VUdaNGRTV3JZMzRrWGI4elowSWg3aHNpajRFczVlcHc3U2diUnctVjBmSWltQzdscHNuT3hWZGdLVk51dVhjdDlBanc1dHc?oc=5"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "paper",
+      "title": "TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution",
+      "url": "https://arxiv.org/abs/2612.43007v1",
+      "summary": "Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs substantial computation and can degrade editing quality. We introduce TLK-Edit, a video editor that transfers editing capabilities learned at conventional resolutions to native 4K videos. Our design combines resolution-consistent local interactions with low-resolution editing guidance to support transfer beyond the training resolution. Built on a predominantly linear-attention diffusion transformer, TLK-Edit introduces a Transferable Locality Kernel (TLK). TLK constrains interactions within the target and with its aligned source to fixed spatiotemporal neighborhoods, keeping the per-token interaction range and attention cost constant across resolutions. To coordinate changes across the video, a shared-weight, two-pass procedure first generates a low-resolution edited preview and then uses it as global guidance for full-resolution editing. Trained only on 540p and 1080p editing pairs, TLK-Edit outperforms existing editors in editing quality on our native 4K benchmark, TLK-4K Bench. On a single NVIDIA B200 GPU, TLK-Edit edits a 49-frame 4K video in 111.87 seconds, achieving a 37.9x speedup over the full-attention Wan 2.2-5B baseline. Project page: https://ziyang1106.github.io/TLK-Edit/.",
+      "source": "arXiv",
+      "published_at": "2026-12-26T19:50:56Z",
+      "authors": [
+        "Ziyang Mai",
+        "Yijun Li",
+        "Yifan Gong",
+        "Soo Ye Kim",
+        "Chongjian Ge",
+        "Weifeng Chen",
+        "Yuqian Zhou",
+        "Yan Kang",
+        "Zhe Lin",
+        "Yu-Wing Tai"
+      ],
+      "tags": [
+        "video_editing"
+      ],
+      "metrics": {},
+      "score": 55.9,
+      "why_cn": "研究方向：视频编辑/理解。建议重点查看方法创新、数据集与客观/主观评测设置。",
+      "item_id": "c99d1362c826",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "video editing",
+        "video editor"
+      ],
+      "creative_cn": "可尝试把「视频编辑/理解」方法做成可交互 Demo，对比原始输入、生成结果和失败样例。",
+      "enrichment_fingerprint": "efc9d8d5e5011810",
+      "icon": "📄",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "基准 / 评测",
+      "resource_links": {
+        "paper": "https://arxiv.org/abs/2612.43007v1",
+        "hf_paper": "https://huggingface.co/papers/2612.43007"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "paper",
+      "title": "RenderSync: Streaming FLAME-to-Gaussian Avatars with Renderer-Guided Audio-Driven Motion",
+      "url": "https://arxiv.org/abs/2612.42936v1",
+      "summary": "Audio-driven face animation has recently benefited from advances in audio-to-motion modeling and photorealistic neural rendering. However, these components are often designed in isolation, making it difficult to construct modular systems that operate under strict streaming constraints. In this work, we present a streaming framework that bridges audio-driven FLAME motion prediction with 3D Gaussian avatar rendering. A causal audio encoder and motion predictor process speech in 40 ms steps, with a configurable look-ahead (0-200 ms) that trades latency for accuracy. To improve lip synchronization, a refinement module predicts residual corrections to the FLAME motion and is trained with supervision from rendered frames. This design keeps motion prediction in an explicit FLAME parameter space while keeping the Gaussian renderer frozen, allowing the same trained motion and refinement modules to be reused across identities without subject-specific fine-tuning. Our framework runs in real time on a single RTX 4090 GPU, with a real-time factor (RTF) of at most 0.80 and an end-to-end latency of 72-272 ms depending on the look-ahead, providing a practical solution for low-latency audio-driven avatar animation with explicit 3D motion control. Code and video demonstrations are available at https://morris88826.github.io/RenderSync/.",
+      "source": "arXiv",
+      "published_at": "2026-12-26T17:05:05Z",
+      "authors": [
+        "Mu-Ruei Tseng",
+        "Samir Patro",
+        "Xin Li"
+      ],
+      "tags": [
+        "avatar_lipsync"
+      ],
+      "metrics": {},
+      "score": 55.5,
+      "why_cn": "研究方向：数字人/口型。建议重点查看方法创新、数据集与客观/主观评测设置。",
+      "item_id": "6481ce64bb2c",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "lip sync"
+      ],
+      "creative_cn": "可尝试把「数字人/口型」方法做成可交互 Demo，对比原始输入、生成结果和失败样例。",
+      "enrichment_fingerprint": "85772693a415c3f7",
+      "icon": "📄",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "模型 / 方法",
+      "resource_links": {
+        "paper": "https://arxiv.org/abs/2612.42936v1",
+        "hf_paper": "https://huggingface.co/papers/2612.42936"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "paper",
+      "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+      "url": "https://arxiv.org/abs/2612.42892v1",
+      "summary": "Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video. Such co-generation could power animation engines and provide structured demonstrations for embodied AI. In particular, generation of dexterous manipulations could resolve the data scarcity problem in Human-Object Interaction (HOI), yet the alignment between generated actions and their visual appearance remains challenging. To this end, we introduce HOIDirector, a framework that learns a joint representation of videos, 3D hand motion, and 2D trajectories of manipulated objects within a pretrained video diffusion transformer. These complementary modalities describe the visual context, hand articulation, and visible effects of an interaction. To learn their correspondences, we introduce a dedicated cross-modal attention head that associates hand and object tokens with their corresponding video regions. We further introduce conditional RoPE biasing, and augment action tokens with positional encodings of corresponding video patches. Together, these mechanisms encourage cross-modal alignment during joint and conditional generation. Experiments show that HOIDirector reliably generates all three modalities, outperforms evaluated baselines in both conditional and joint generation, and achieves the best alignment between videos and 3D hand motion. Code and models will be open-sourced.",
+      "source": "arXiv",
+      "published_at": "2026-12-26T15:48:21Z",
+      "authors": [
+        "David Romero",
+        "Alexander Pondaven",
+        "Viacheslav Iablochnikov",
+        "Fabio Pizzati",
+        "Ivan Laptev"
+      ],
+      "tags": [
+        "video_generation"
+      ],
+      "metrics": {},
+      "score": 55.4,
+      "why_cn": "研究方向：视频生成。建议重点查看方法创新、数据集与客观/主观评测设置。",
+      "item_id": "4d6f9547fe8c",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "video diffusion"
+      ],
+      "creative_cn": "可尝试把「视频生成」方法做成可交互 Demo，对比原始输入、生成结果和失败样例。",
+      "enrichment_fingerprint": "c9f95eab81601b6d",
+      "icon": "📄",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "模型 / 方法",
+      "resource_links": {
+        "paper": "https://arxiv.org/abs/2612.42892v1",
+        "hf_paper": "https://huggingface.co/papers/2612.42892"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "paper",
+      "title": "PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling",
+      "url": "https://arxiv.org/abs/2612.42818v1",
+      "summary": "Hands change the world; cameras only look at it. An egocentric world model must therefore remember not only where things are but what happened to them, such as which drawer was opened or what went into a cup, long after those objects leave the view. Most long-horizon video world models build a retrieval rule such as camera overlap or a sliding window into training, which discards the intervening actions that explain these changes. We present PhyStory, an open-source 5B egocentric world model that instead keeps the full chronological history in context. Each 30 fps chunk attends to up to 2,048 past frames, about 17 minutes, tagged with camera pose, hand skeletons and timestamps, so the model learns end to end how actions alter the scene. A hybrid backbone without dense attention makes this affordable: FlowDelta linear-attention layers carry the evolving state, block-sparse layers retrieve fine detail, and history is encoded once per chunk. We train on WMData, over 110M egocentric clips under a unified camera and hand interface, and distill a 3-step real-time model with CausalStream. On LotusTea-Bench, PhyStory recalls post-interaction state 19 points better than Seedance 2.0, and it ranks first on WorldOracle Human Hand at both 30 s and 2 min and on WorldMemBench object geometry. The 3-step model keeps this quality and runs faster than real time at 480p on NVIDIA B300 and Moore Threads S5000 GPUs. We release weights, data tools and kernels.",
+      "source": "arXiv",
+      "published_at": "2026-12-26T14:01:17Z",
+      "authors": [
+        "Yijie Xu",
+        "Sicheng Hu",
+        "Hongyang Cheng",
+        "Meihao Fan",
+        "Hao Jiang",
+        "Gyeryung Oh",
+        "Yutong Chen",
+        "Zhijun Yin",
+        "Larry Di",
+        "Yaoxu Lyu",
+        "Qianran Li",
+        "Weimin Ouyang",
+        "Peterson Co",
+        "Dongliang Li",
+        "Henghua Liu",
+        "Chunxuan Jiao",
+        "Sixiang Chen",
+        "Yulin Luo",
+        "Guoliang Liu",
+        "Chief Hsieh",
+        "Gaole Dai",
+        "Jiaming Liu",
+        "Zhongxia Zhao",
+        "Huajie Tan",
+        "Shanghang Zhang"
+      ],
+      "tags": [
+        "video_generation"
+      ],
+      "metrics": {},
+      "score": 55.2,
+      "why_cn": "研究方向：视频生成。建议重点查看方法创新、数据集与客观/主观评测设置。",
+      "item_id": "5cf334997916",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "world model"
+      ],
+      "creative_cn": "可尝试把「视频生成」方法做成可交互 Demo，对比原始输入、生成结果和失败样例。",
+      "enrichment_fingerprint": "bfa5e98b5c5eb508",
+      "icon": "📄",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "模型 / 方法",
+      "resource_links": {
+        "paper": "https://arxiv.org/abs/2612.42818v1",
+        "hf_paper": "https://huggingface.co/papers/2612.42818"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "product",
@@ -1574,7 +1978,7 @@
         "avatar_lipsync"
       ],
       "metrics": {},
-      "score": 58.4,
+      "score": 55.2,
       "why_cn": "产品方向：数字人/口型。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
       "item_id": "83cc03c014a4",
       "title_cn": "",
@@ -1593,7 +1997,203 @@
         "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNzFXTEtLV2xFb3h5RjQ3OUpJbnN5dlpGSTRPdFB6aWo0d2h4S05WaTNBOEZtTGJsaUJ0OUt3MzJPMV9VaGtZMDFBUW13TVkwMDZBRU44SV96VUcxLThweTBQeEctd3UzdlUxcWIzQ1V2VGZ5WEtuZ2pWcE1LYnRyNw?oc=5"
       },
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "paper",
+      "title": "Watermarking Across Avatar Synthesis for Digital Human Authenticity in the Metaverse",
+      "url": "https://arxiv.org/abs/2612.42802v1",
+      "summary": "Assessing the authenticity of digital human avatars in the metaverse requires traceable links to the photographs from which they are synthesized. Unlike conventional image distortions, photo-based avatar synthesis through 3D face reconstruction transforms a source photograph into facial geometry and texture, thereby requiring watermark information to survive this reconstruction process. This paper introduces a reconstruction-aware training channel for watermark transfer across avatar synthesis using a learned photograph-to-texture surrogate. The differentiable surrogate is frozen during joint encoder-decoder optimization, allowing texture-domain recovery errors to guide source-image embedding without backpropagating through or modifying the actual reconstruction model. During evaluation, watermarked images undergo actual 3D face reconstruction, and messages are recovered from the resulting facial textures. Experiments on 5,000 held-out FFHQ photographs show that payload bit accuracy after Hierarchical Representation Network (HRN) reconstruction increased from 98.53% to 99.35% with Bose-Chaudhuri-Hocquenghem (BCH) error correction. Mean source-image PSNR was 43.30 dB. On 500 matched photographs, joint training improved raw bit accuracy by 8.43 percentage points over decoder-only training. Further evaluations demonstrate robustness across eight attack types, achieving 95.22% average BCH-corrected payload bit accuracy, and generalization to a second reconstruction model, 3DDFA_V2, with 97.28% corrected bit accuracy on CelebA-HQ.",
+      "source": "arXiv",
+      "published_at": "2026-12-26T13:39:18Z",
+      "authors": [
+        "Yijie Lin",
+        "Ching-Chun Chang",
+        "Jun Liu",
+        "Weihang Ran",
+        "Ye Yao",
+        "Isao Echizen"
+      ],
+      "tags": [
+        "avatar_lipsync"
+      ],
+      "metrics": {},
+      "score": 55.1,
+      "why_cn": "研究方向：数字人/口型。建议重点查看方法创新、数据集与客观/主观评测设置。",
+      "item_id": "d2e825883748",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "digital human"
+      ],
+      "creative_cn": "可尝试把「数字人/口型」方法做成可交互 Demo，对比原始输入、生成结果和失败样例。",
+      "enrichment_fingerprint": "e5a51166ad6f8434",
+      "icon": "📄",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "模型 / 方法",
+      "resource_links": {
+        "paper": "https://arxiv.org/abs/2612.42802v1",
+        "hf_paper": "https://huggingface.co/papers/2612.42802"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "paper",
+      "title": "World Models Beyond Native Encoders: Guiding Perception and Task Readouts with Frozen Dynamics",
+      "url": "https://arxiv.org/abs/2612.42651v1",
+      "summary": "Can a frozen world model support different visual encoders and task objectives? We use forecasts from the public DINO-WM PushT predictor to guide both perception and task readouts while keeping the predictor and visual backbones frozen. Each encoder independently fits a ridge map using 1,024 shared image pairs. On 50 previously inspected validation tasks, ViT-B/16 observations and MobileNetV3 goals solve 44 tasks, compared with 45 for native DINOv2. In a separate closed-loop test with MobileNetV3 on both inputs, live images raise success by 26.8 percentage points over repeating the initial image. A five-dimensional readout calibrated on forecasts and simulated pose labels ranks the same candidate rollouts for position or orientation. Across 3,072 closed-loop starts, forecast calibration reduces mean position error from 15.06 to 12.49 pixels relative to calibration on observed frames. The corresponding orientation advantage remains unresolved. We also use one-step forecast residuals to refine perception without block-pose labels while preserving every reference-pair mean. Refining only the goal map improves four-way accuracy by 3.20 percentage points. In the 3,072-start study, refining both inputs increases position error by 0.87 pixels with the original readout. In an independent 2-by-2 study on 1,536 new starts, the same perceptual update raises mean position error by 0.94 pixels with the original readout fixed (descriptive) and lowers it by 1.11 pixels with the recalibrated readout fixed. The interaction is 2.04 pixels (99% CI [0.91, 3.18]). Replacing both components together does not establish a net improvement over the original pair. These results distinguish reference preservation, compatibility with a task readout, and overall control performance.",
+      "source": "arXiv",
+      "published_at": "2026-12-26T08:48:07Z",
+      "authors": [
+        "Kaixiang Shu"
+      ],
+      "tags": [
+        "video_generation"
+      ],
+      "metrics": {},
+      "score": 54.5,
+      "why_cn": "研究方向：视频生成。建议重点查看方法创新、数据集与客观/主观评测设置。",
+      "item_id": "ceac4547cccb",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "world model"
+      ],
+      "creative_cn": "可尝试把「视频生成」方法做成可交互 Demo，对比原始输入、生成结果和失败样例。",
+      "enrichment_fingerprint": "161711a35eb575aa",
+      "icon": "📄",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "研究 / 分析",
+      "resource_links": {
+        "paper": "https://arxiv.org/abs/2612.42651v1",
+        "hf_paper": "https://huggingface.co/papers/2612.42651"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "paper",
+      "title": "SpeechScript: Text-to-Speech as Program Generation",
+      "url": "https://arxiv.org/abs/2612.42632v1",
+      "summary": "We present SpeechScript, which casts text-to-speech synthesis as program generation. Our approach separates the acoustic properties that a language model must predict from those that a synthesizer can compute. Using only its original vocabulary, a 0.8B-parameter text-only language model writes a human-readable program with interpretable acoustic controls. The model first plans the timing and pitch of the entire utterance, then specifies source levels and formant frequencies for each phone. A differentiable source-filter renderer with about 1M learned parameters derives the harmonic structure of voiced speech from these controls and synthesizes the waveform. Users can directly edit any control, from pause durations to vowel formants, and re-render speech without rerunning the language model. We fit programs to recordings by backpropagating through the renderer and fine-tune the language model on the resulting transcript-program pairs. On the LJSpeech test set, SpeechScript achieves a word error rate of 1.34%, compared with 2.47% for FS-TTS and 5.22% for VoiceCraft. It also matches or exceeds both baselines in speaker similarity and predicted naturalness.",
+      "source": "arXiv",
+      "published_at": "2026-12-26T08:16:07Z",
+      "authors": [
+        "Zhisheng Zheng",
+        "Yi-Jen Shih",
+        "Puyuan Peng",
+        "Haohe Liu",
+        "Abdelrahman Mohamed",
+        "David Harwath"
+      ],
+      "tags": [
+        "speech_generation"
+      ],
+      "metrics": {},
+      "score": 54.4,
+      "why_cn": "研究方向：语音生成。建议重点查看方法创新、数据集与客观/主观评测设置。",
+      "item_id": "a07e52e080e2",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "text-to-speech",
+        "speech synthesis"
+      ],
+      "creative_cn": "可尝试把「语音生成」方法做成可交互 Demo，对比原始输入、生成结果和失败样例。",
+      "enrichment_fingerprint": "6dc8bbceeaab1c29",
+      "icon": "📄",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "模型 / 方法",
+      "resource_links": {
+        "paper": "https://arxiv.org/abs/2612.42632v1",
+        "hf_paper": "https://huggingface.co/papers/2612.42632"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "product",
+      "title": "The 10 Best AI Text-to-Video Tools for 2026",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KMVFIdkZ1S1NvSzcyZFBiR283YUlkbjdTZjdYdmg2Uk9sVVRRUGJFNlZHN25hNWRyQ1FaQVE0LXU2akI2NmV0TFBrQVktcm0zOWl1ckFobWxpVkROQXBLRE1wTFh6dXF4aEw1eHFsUEk0ZHlG?oc=5",
+      "summary": "The 10 Best AI Text-to-Video Tools for 2026 HeyGen",
+      "source": "HeyGen",
+      "published_at": "2026-12-27T08:00:00Z",
+      "authors": [],
+      "tags": [
+        "video_generation"
+      ],
+      "metrics": {},
+      "score": 54.4,
+      "why_cn": "产品方向：视频生成。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
+      "item_id": "bc4e143b551b",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "text-to-video"
+      ],
+      "creative_cn": "可拆解其「视频生成」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
+      "enrichment_fingerprint": "23a72cd9d2f676ce",
+      "icon": "🎬",
+      "product_name_cn": "The 10 Best AI Text-to-Video Tools for 2026",
+      "company_cn": "HeyGen",
+      "what_is_it_cn": "一项围绕视频生成的产品、功能更新或创意工具，具体开放范围以原文为准。",
+      "resource_type_cn": "产品 / 功能",
+      "resource_links": {
+        "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KMVFIdkZ1S1NvSzcyZFBiR283YUlkbjdTZjdYdmg2Uk9sVVRRUGJFNlZHN25hNWRyQ1FaQVE0LXU2akI2NmV0TFBrQVktcm0zOWl1ckFobWxpVkROQXBLRE1wTFh6dXF4aEw1eHFsUEk0ZHlG?oc=5"
+      },
+      "first_seen_at": "2026-12-21",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "paper",
+      "title": "Beyond Code or Pixels: Spatiotemporal Orchestration for Controllable Long-Form Video Generation",
+      "url": "https://arxiv.org/abs/2612.42579v1",
+      "summary": "Long-form video production is inherently iterative. As creators develop, revise and extend a video, they need to control individual scene elements precisely, maintain consistency across distant moments and preserve visual fidelity throughout successive revisions. A central challenge lies in how to represent an evolving scene to support these requirements. Video diffusion models synthesize detailed appearance and natural motion, but their outputs entangle geometry, appearance, motion and visibility, making individual elements difficult to manipulate and reuse. Programmatic representations expose these variables explicitly, yet capturing realistic appearance and complex interactions requires extensive modeling and animation. We introduce Polyphony, an agentic framework that orchestrates programmatic rendering and video synthesis through a persistent, editable scene representation. Our key insight is that a shot can be too coarse a unit for editing and too narrow a unit for continuity. Polyphony therefore combines independently editable layers within shots with a shared scene graph, timeline and event history across shots. This shared state keeps rendered and synthesized elements aligned in space and synchronized at key events. Language agents interleave generation and verification, using the same spatiotemporal constraints encoded in this shared state to guide rendering and synthesis and to detect and correct inconsistencies as the video evolves. Across diverse production scenarios, Polyphony supports targeted edits to scene layouts, motion, lighting and camera views while preserving unrelated elements. These results illustrate how a persistent scene representation can help creators maintain visual fidelity and spatiotemporal consistency as they revise videos, revisit scenes from new viewpoints and extend sequences over time.",
+      "source": "arXiv",
+      "published_at": "2026-12-26T06:53:02Z",
+      "authors": [
+        "Yihui Qu",
+        "Liming Tan",
+        "Ye Chen",
+        "Feifei Li",
+        "Feng Gu",
+        "XiaoYi Joye Mao",
+        "Dongjin Zhang",
+        "Bingbing Ni"
+      ],
+      "tags": [
+        "video_generation"
+      ],
+      "metrics": {},
+      "score": 54.3,
+      "why_cn": "研究方向：视频生成。建议重点查看方法创新、数据集与客观/主观评测设置。",
+      "item_id": "b8bb0256b854",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "video generation",
+        "video diffusion"
+      ],
+      "creative_cn": "可尝试把「视频生成」方法做成可交互 Demo，对比原始输入、生成结果和失败样例。",
+      "enrichment_fingerprint": "d433dbec3af86bfe",
+      "icon": "📄",
+      "product_name_cn": "",
+      "company_cn": "",
+      "what_is_it_cn": "",
+      "resource_type_cn": "模型 / 方法",
+      "resource_links": {
+        "paper": "https://arxiv.org/abs/2612.42579v1",
+        "hf_paper": "https://huggingface.co/papers/2612.42579"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "product",
@@ -1607,7 +2207,7 @@
         "speech_generation"
       ],
       "metrics": {},
-      "score": 56.1,
+      "score": 52.9,
       "why_cn": "产品方向：语音生成。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
       "item_id": "72c4e27e2043",
       "title_cn": "",
@@ -1626,7 +2226,7 @@
         "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWFlRGFHNnByelRTN1BsNzF5M1FJUUd6WG9nbndkaVQ2eVlzNV9MMUNOU1h1d2dTLVlrWGpIYXNfSVNIU3lOR2F5OF9VbGNVMmtIR2lSTkwzLUdkQWZzamhLbS0takNES2ZoVTNSa01UbXlIa0NoRE9kanZEM3UxSkhOUzhvdw?oc=5"
       },
       "first_seen_at": "2026-12-27",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "product",
@@ -1640,7 +2240,7 @@
         "creator_tools"
       ],
       "metrics": {},
-      "score": 55.3,
+      "score": 52.1,
       "why_cn": "产品方向：创作者工具。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
       "item_id": "6035a83e5d07",
       "title_cn": "",
@@ -1660,7 +2260,7 @@
         "source": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50R3psVmkzekR2SlU5cjdiM0xEaEhRcmFtN283cE1YX0haR1ptcVFhSXVmZ2Q3Zjl6RUtSSk9RTG5TZFROcGlLWGZENk1LWVd2?oc=5"
       },
       "first_seen_at": "2026-12-27",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "product",
@@ -1674,7 +2274,7 @@
         "avatar_lipsync"
       ],
       "metrics": {},
-      "score": 55.1,
+      "score": 51.9,
       "why_cn": "产品方向：数字人/口型。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
       "item_id": "dee6e06a2cf6",
       "title_cn": "",
@@ -1693,7 +2293,74 @@
         "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbWFCWFJlLUo0RVA3dk9aaTFpUmk3VVQ0MTJ3OFpON0JTNWhBcjV5Z2V6ZS1vOER3UTdVc2FmN1p3UDlfY1Vnek5JUF9qM0t2N0k1SW1kWF9UXzZ5VzlaRlZBSUxFdkJRREFGaEltYXBNOHcyRDhDMVA0YU85RFpJWkRMQ2xQcmNYZk0xNmloemx3QXRqQUNzbFN2VTg0dktDcUJzOXprejIza0lWek11Z0NrZ0U?oc=5"
       },
       "first_seen_at": "2026-12-27",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "product",
+      "title": "Alibaba Launches HappyShrimp 2.0 for AI Music Generation",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMS1ENmh5Y3RIX0VjMTdxZGF4LVd6dExMa0xWVDJ1U1VoVzcybnNNenhNM3lZOHFPSWQtXy10Y1QwcFc2MGNSTGV2d0JxdlIzMmxibEFLVVJwXzI3aHZVb3dmTDk4RndfbkN2T1VlREhSRUg1YUdNZnhsZllaalU1azFVcllrYUNtY2VpS2hIU3Y4VjQ?oc=5",
+      "summary": "Alibaba Launches HappyShrimp 2.0 for AI Music Generation entARABI",
+      "source": "entARABI",
+      "published_at": "2026-12-26T11:20:36Z",
+      "authors": [],
+      "tags": [
+        "music"
+      ],
+      "metrics": {},
+      "score": 51.8,
+      "why_cn": "产品方向：音乐智能。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
+      "item_id": "0969210956f9",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "music generation"
+      ],
+      "creative_cn": "可拆解其「音乐智能」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
+      "enrichment_fingerprint": "76cceb06bd84217b",
+      "icon": "🎵",
+      "product_name_cn": "Alibaba Launches HappyShrimp 2.0 for AI Music Generation",
+      "company_cn": "entARABI",
+      "what_is_it_cn": "一项围绕音乐智能的产品、功能更新或创意工具，具体开放范围以原文为准。",
+      "resource_type_cn": "产品 / 功能",
+      "resource_links": {
+        "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMS1ENmh5Y3RIX0VjMTdxZGF4LVd6dExMa0xWVDJ1U1VoVzcybnNNenhNM3lZOHFPSWQtXy10Y1QwcFc2MGNSTGV2d0JxdlIzMmxibEFLVVJwXzI3aHZVb3dmTDk4RndfbkN2T1VlREhSRUg1YUdNZnhsZllaalU1azFVcllrYUNtY2VpS2hIU3Y4VjQ?oc=5"
+      },
+      "first_seen_at": "2026-12-29",
+      "last_seen_at": "2026-12-29"
+    },
+    {
+      "kind": "product",
+      "title": "Muse Video 2 and the New Era of AI Filmmaking- From Imagination to the Screen",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd0IyNmdSWjJWNzc4OXRQdmdoTC1VYkRsQ0p3c0ItbXF4QkR1TVU2N3lMX25XcURFN1ZnWGFiTEdBLS1rZmlHMzdlY3JIUEZFTGloY0FfNEdET2ZpcTB2NWdCVEw3N2xKaVhqTmk5UkxOTDBJbE1mYXFXR01ybTVvdVpsZHc2a25BTnZObzA4Z000c3BjWVl0UUpBZWs1UTRUd1dQbGU5cl8zUDBB?oc=5",
+      "summary": "Muse Video 2 and the New Era of AI Filmmaking- From Imagination to the Screen Nerdbot",
+      "source": "Nerdbot",
+      "published_at": "2026-12-26T10:31:28Z",
+      "authors": [],
+      "tags": [
+        "creator_tools"
+      ],
+      "metrics": {},
+      "score": 51.7,
+      "why_cn": "产品方向：创作者工具。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
+      "item_id": "3eced9ee04dd",
+      "title_cn": "",
+      "summary_cn": "",
+      "keywords_cn": [
+        "ai filmmaking",
+        "ai film"
+      ],
+      "creative_cn": "可拆解其「创作者工具」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
+      "enrichment_fingerprint": "7a9d73aa15628c57",
+      "icon": "🛠️",
+      "product_name_cn": "Muse Video 2 and the New Era of AI Filmmaking- From Imagination to the Screen",
+      "company_cn": "Nerdbot",
+      "what_is_it_cn": "一项围绕创作者工具的产品、功能更新或创意工具，具体开放范围以原文为准。",
+      "resource_type_cn": "产品 / 功能",
+      "resource_links": {
+        "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd0IyNmdSWjJWNzc4OXRQdmdoTC1VYkRsQ0p3c0ItbXF4QkR1TVU2N3lMX25XcURFN1ZnWGFiTEdBLS1rZmlHMzdlY3JIUEZFTGloY0FfNEdET2ZpcTB2NWdCVEw3N2xKaVhqTmk5UkxOTDBJbE1mYXFXR01ybTVvdVpsZHc2a25BTnZObzA4Z000c3BjWVl0UUpBZWs1UTRUd1dQbGU5cl8zUDBB?oc=5"
+      },
+      "first_seen_at": "2026-12-27",
+      "last_seen_at": "2026-12-29"
     },
     {
       "kind": "product",
@@ -1707,7 +2374,7 @@
         "video_generation"
       ],
       "metrics": {},
-      "score": 54.4,
+      "score": 51.2,
       "why_cn": "产品方向：视频生成。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
       "item_id": "e8982475a58f",
       "title_cn": "",
@@ -1726,272 +2393,7 @@
         "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLV9oVzM5a3RwSUFlbFhrUXpNaUJuX3ItbmQ2LXQyaE5aT1pfTVg2M0xUbGFzRjFVaF9GV3VrNkhMa09JR0JyeGx3cktfaEdsdnY4T3JkdC1QSjVEU29TTlhLOUtUSTQ2M0RzVEU3S2E3WHZNMzdLOWF1SW1MSkY0ZTJBN051SXlMNHo4X25UbTBfbUg0VVB3bktiMVlOMTBtQVE?oc=5"
       },
       "first_seen_at": "2026-08-23",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "product",
-      "title": "SocialCTL – AI Social Media Management, Content Creation & Automated Publishing",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb013REdtaEgtc0s5eDVpUEZpQmI3bjlndmVLeFVjTk0zZU5NMFJYVTN0VVhfV0hVYm8xNWFSemRwb05WdFNuNk1uakZoQ0xyeUN1SXhqeEt1M1NSaFYzV21IUDRJUC1kQ240VUV1YjUwTFNZUkRVRnJVRHF6WHhIWEROdEYzbnR6dUhoLTN1YVFxVFpabmJWTTVBZktUZw?oc=5",
-      "summary": "SocialCTL – AI Social Media Management, Content Creation & Automated Publishing quasa.io",
-      "source": "quasa.io",
-      "published_at": "2026-12-25T17:03:50Z",
-      "authors": [],
-      "tags": [
-        "creator_tools"
-      ],
-      "metrics": {},
-      "score": 52.8,
-      "why_cn": "产品方向：创作者工具。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
-      "item_id": "c0f1cde9d1be",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "content creation"
-      ],
-      "creative_cn": "可拆解其「创作者工具」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
-      "enrichment_fingerprint": "d2ec3b908107b29a",
-      "icon": "🛠️",
-      "product_name_cn": "SocialCTL – AI Social Media Management, Content Creation & Automated Publishing",
-      "company_cn": "quasa.io",
-      "what_is_it_cn": "一项围绕创作者工具的产品、功能更新或创意工具，具体开放范围以原文为准。",
-      "resource_type_cn": "产品 / 功能",
-      "resource_links": {
-        "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb013REdtaEgtc0s5eDVpUEZpQmI3bjlndmVLeFVjTk0zZU5NMFJYVTN0VVhfV0hVYm8xNWFSemRwb05WdFNuNk1uakZoQ0xyeUN1SXhqeEt1M1NSaFYzV21IUDRJUC1kQ240VUV1YjUwTFNZUkRVRnJVRHF6WHhIWEROdEYzbnR6dUhoLTN1YVFxVFpabmJWTTVBZktUZw?oc=5"
-      },
-      "first_seen_at": "2026-12-26",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "product",
-      "title": "Wubble – AI Audio Platform, Music Generation & Conversational Editing",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOazRqem42SEhvZ3FNcXA5aTZPVzFOdjFVa00zTnFOQ3hWUF96OHduLVFMZlZZUnM4UnZEbW1ndUpxOHlNRWpaVG82MXBKYThPRkFXWllmZ2tKd0RTaGhQZDhtdlZpakUwRDZ2dVRweVJLS1RYRk9UTDVrWXlrQk1pZ0NTNXd3dmxseThLRUp5Tnk?oc=5",
-      "summary": "Wubble – AI Audio Platform, Music Generation & Conversational Editing quasa.io",
-      "source": "quasa.io",
-      "published_at": "2026-12-25T16:34:18Z",
-      "authors": [],
-      "tags": [
-        "music"
-      ],
-      "metrics": {},
-      "score": 52.7,
-      "why_cn": "产品方向：音乐智能。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
-      "item_id": "52882cbd8eed",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "music generation"
-      ],
-      "creative_cn": "可拆解其「音乐智能」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
-      "enrichment_fingerprint": "0514039014fad721",
-      "icon": "🎵",
-      "product_name_cn": "Wubble – AI Audio Platform, Music Generation & Conversational Editing",
-      "company_cn": "quasa.io",
-      "what_is_it_cn": "一项围绕音乐智能的产品、功能更新或创意工具，具体开放范围以原文为准。",
-      "resource_type_cn": "产品 / 功能",
-      "resource_links": {
-        "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOazRqem42SEhvZ3FNcXA5aTZPVzFOdjFVa00zTnFOQ3hWUF96OHduLVFMZlZZUnM4UnZEbW1ndUpxOHlNRWpaVG82MXBKYThPRkFXWllmZ2tKd0RTaGhQZDhtdlZpakUwRDZ2dVRweVJLS1RYRk9UTDVrWXlrQk1pZ0NTNXd3dmxseThLRUp5Tnk?oc=5"
-      },
-      "first_seen_at": "2026-12-26",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "product",
-      "title": "Flick – AI Filmmaking Platform, Storyboarding & Timeline Editing",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeVEtSmRMYnpIaVMxV01ZSzhpOE85bkZGV3drMG5Cd291TjFwdHE1b1Z1UUktbDBacXJVbzdGMlNUZkM5QnNsTGZTS0JxcnJXTlRSSEdndFgtVnl5dUxqYlJEc2FBQzdXWkVsRTdVZFFhNXlTSjBYTXFvZHZHYlpJa0dqaUVKSzRBQ0E?oc=5",
-      "summary": "Flick – AI Filmmaking Platform, Storyboarding & Timeline Editing Quasa.io",
-      "source": "Quasa.io",
-      "published_at": "2026-12-25T16:28:03Z",
-      "authors": [],
-      "tags": [
-        "creator_tools"
-      ],
-      "metrics": {},
-      "score": 52.7,
-      "why_cn": "产品方向：创作者工具。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
-      "item_id": "08e1b365de03",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "ai filmmaking",
-        "ai film"
-      ],
-      "creative_cn": "可拆解其「创作者工具」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
-      "enrichment_fingerprint": "80c90dd602bd9ba2",
-      "icon": "🛠️",
-      "product_name_cn": "Flick – AI Filmmaking Platform, Storyboarding & Timeline Editing",
-      "company_cn": "Quasa.io",
-      "what_is_it_cn": "一项围绕创作者工具的产品、功能更新或创意工具，具体开放范围以原文为准。",
-      "resource_type_cn": "产品 / 功能",
-      "resource_links": {
-        "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeVEtSmRMYnpIaVMxV01ZSzhpOE85bkZGV3drMG5Cd291TjFwdHE1b1Z1UUktbDBacXJVbzdGMlNUZkM5QnNsTGZTS0JxcnJXTlRSSEdndFgtVnl5dUxqYlJEc2FBQzdXWkVsRTdVZFFhNXlTSjBYTXFvZHZHYlpJa0dqaUVKSzRBQ0E?oc=5"
-      },
-      "first_seen_at": "2026-12-26",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "product",
-      "title": "How a text-to-speech AI model fits inside a QR code",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS2lLQ1l2YXJpLXVQdVFCX1ZFaXZ4am51LUJCbWsydFAzNzR3RjI2RzZFdUhyc3NyRENfZFpVckptLWU4YVRybWlXVDZndWdJdkltZDZSQ3NlRWx4dnRBejlKRTdSdUlIUGJ2VGZPOFpPamNpVVh4MzI0NHBFSjdvVks5SGRuanJSRzJ2cTNleVhfZ3ctM1N1Qno3WU9NNG4zMXJtbEllaG8zZVNlVWpleTluTG9abW5GdjFZbm5n?oc=5",
-      "summary": "How a text-to-speech AI model fits inside a QR code KarloBag.eu",
-      "source": "KarloBag.eu",
-      "published_at": "2026-12-25T14:19:23Z",
-      "authors": [],
-      "tags": [
-        "speech_generation"
-      ],
-      "metrics": {},
-      "score": 52.4,
-      "why_cn": "产品方向：语音生成。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
-      "item_id": "27b634f9f041",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "text-to-speech"
-      ],
-      "creative_cn": "可拆解其「语音生成」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
-      "enrichment_fingerprint": "3563c9279f46ba45",
-      "icon": "🎙️",
-      "product_name_cn": "How a text-to-speech AI model fits inside a QR code",
-      "company_cn": "KarloBag.eu",
-      "what_is_it_cn": "一项围绕语音生成的产品、功能更新或创意工具，具体开放范围以原文为准。",
-      "resource_type_cn": "产品 / 功能",
-      "resource_links": {
-        "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS2lLQ1l2YXJpLXVQdVFCX1ZFaXZ4am51LUJCbWsydFAzNzR3RjI2RzZFdUhyc3NyRENfZFpVckptLWU4YVRybWlXVDZndWdJdkltZDZSQ3NlRWx4dnRBejlKRTdSdUlIUGJ2VGZPOFpPamNpVVh4MzI0NHBFSjdvVks5SGRuanJSRzJ2cTNleVhfZ3ctM1N1Qno3WU9NNG4zMXJtbEllaG8zZVNlVWpleTluTG9abW5GdjFZbm5n?oc=5"
-      },
-      "first_seen_at": "2026-12-26",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "product",
-      "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNR1IyWkZqRlpGbk1YNmNVYnQwTGJScFhLMTRaemkxTEFxeWtHMnVONDJqVG1Qd29KTVlLaUlwaFFHX2pneFdJQUpDamZ3QlVBSHltRHpPemRRbkdiWWl5eXd1cVdVLTBvVTRoX0ptT0NXSm5WdmNiS19sYndnNUp3MTZDajB0LTdRRHN1QTZNc2lYa0hYYl8ybTlhaVo5SWNxcVNjSktkaFdCX2JWR0RyZVM3QTlHNFNVc3I3ZlkyZ1pmd1FLZm9nMHpBU0h3S0oyN3VtSGpjWU5nMTBrNV9PNTlTWElUZFZZRlN2Q19CSGtzSjVndnhWVkVqcU9WSE9iVzRLR2NHOXpBdllMMGtfWl84M012TTNLNi1CR0tsSXlSVXNweGVDdGhfQVVLSjA?oc=5",
-      "summary": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required Tom's Hardware",
-      "source": "Tom's Hardware",
-      "published_at": "2026-12-25T13:00:00Z",
-      "authors": [],
-      "tags": [
-        "speech_generation"
-      ],
-      "metrics": {},
-      "score": 52.2,
-      "why_cn": "产品方向：语音生成。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
-      "item_id": "b8b26b7cf3ad",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "text-to-speech"
-      ],
-      "creative_cn": "可拆解其「语音生成」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
-      "enrichment_fingerprint": "a06e8c3a84035108",
-      "icon": "🎙️",
-      "product_name_cn": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required",
-      "company_cn": "Tom's Hardware",
-      "what_is_it_cn": "一项围绕语音生成的产品、功能更新或创意工具，具体开放范围以原文为准。",
-      "resource_type_cn": "产品 / 功能",
-      "resource_links": {
-        "source": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNR1IyWkZqRlpGbk1YNmNVYnQwTGJScFhLMTRaemkxTEFxeWtHMnVONDJqVG1Qd29KTVlLaUlwaFFHX2pneFdJQUpDamZ3QlVBSHltRHpPemRRbkdiWWl5eXd1cVdVLTBvVTRoX0ptT0NXSm5WdmNiS19sYndnNUp3MTZDajB0LTdRRHN1QTZNc2lYa0hYYl8ybTlhaVo5SWNxcVNjSktkaFdCX2JWR0RyZVM3QTlHNFNVc3I3ZlkyZ1pmd1FLZm9nMHpBU0h3S0oyN3VtSGpjWU5nMTBrNV9PNTlTWElUZFZZRlN2Q19CSGtzSjVndnhWVkVqcU9WSE9iVzRLR2NHOXpBdllMMGtfWl84M012TTNLNi1CR0tsSXlSVXNweGVDdGhfQVVLSjA?oc=5"
-      },
-      "first_seen_at": "2026-12-26",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "product",
-      "title": "OpenAI Adds Audio Generation to ChatGPT and Codex, Synthesizing Everything From Sound Effects to Background Music From Text",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SMnhBbUNRREhHNVZ5NGRhbzZhRDRycy1fUGg0NUtfMmdiaVkwVzBKSEVkNWZCa29DTmt3QWUwT185YjI5XzEwUjVFS2NtZDFEM0hxOEhtc1BYUmZFVGVxdUVTSjJVN0c1VENOU0tIdUw5UFpMT0E?oc=5",
-      "summary": "OpenAI Adds Audio Generation to ChatGPT and Codex, Synthesizing Everything From Sound Effects to Background Music From Text BigGo Finance",
-      "source": "BigGo Finance",
-      "published_at": "2026-12-25T09:05:00Z",
-      "authors": [],
-      "tags": [
-        "audio_generation"
-      ],
-      "metrics": {},
-      "score": 51.8,
-      "why_cn": "产品方向：音频/音效生成。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
-      "item_id": "83df1b73e9da",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "audio generation"
-      ],
-      "creative_cn": "可拆解其「音频/音效生成」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
-      "enrichment_fingerprint": "cf0ba9a2444a82bb",
-      "icon": "🔊",
-      "product_name_cn": "OpenAI Adds Audio Generation to ChatGPT and Codex, Synthesizing Everything From Sound Effects to Background Music From Text",
-      "company_cn": "BigGo Finance",
-      "what_is_it_cn": "一项围绕音频/音效生成的产品、功能更新或创意工具，具体开放范围以原文为准。",
-      "resource_type_cn": "产品 / 功能",
-      "resource_links": {
-        "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SMnhBbUNRREhHNVZ5NGRhbzZhRDRycy1fUGg0NUtfMmdiaVkwVzBKSEVkNWZCa29DTmt3QWUwT185YjI5XzEwUjVFS2NtZDFEM0hxOEhtc1BYUmZFVGVxdUVTSjJVN0c1VENOU0tIdUw5UFpMT0E?oc=5"
-      },
-      "first_seen_at": "2026-12-27",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "product",
-      "title": "Seedance 2.6 Debuts at #2 in Image-to-Video, #3 in T2V",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YdmtfbHVMT1owb211Skg4RkpVcEx6Z0xKY2hpUVN3enR1UzNBQk5KLUJzWDlwSF9HS0NuN1Zic0VRcXlNcFpIUnZSc1VEaF95V2ExaWdaLXJWRTI4em16RmREckx5aUx3bEJUMWFn?oc=5",
-      "summary": "Seedance 2.6 Debuts at #2 in Image-to-Video, #3 in T2V OrcaRouter",
-      "source": "OrcaRouter",
-      "published_at": "2026-12-25T08:36:40Z",
-      "authors": [],
-      "tags": [
-        "video_generation"
-      ],
-      "metrics": {},
-      "score": 51.7,
-      "why_cn": "产品方向：视频生成。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
-      "item_id": "17915dd0f102",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "image-to-video"
-      ],
-      "creative_cn": "可拆解其「视频生成」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
-      "enrichment_fingerprint": "a0e9c92042ef8424",
-      "icon": "🎬",
-      "product_name_cn": "Seedance 2.6 Debuts at #2 in Image-to-Video, #3 in T2V",
-      "company_cn": "OrcaRouter",
-      "what_is_it_cn": "一项围绕视频生成的产品、功能更新或创意工具，具体开放范围以原文为准。",
-      "resource_type_cn": "产品 / 功能",
-      "resource_links": {
-        "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YdmtfbHVMT1owb211Skg4RkpVcEx6Z0xKY2hpUVN3enR1UzNBQk5KLUJzWDlwSF9HS0NuN1Zic0VRcXlNcFpIUnZSc1VEaF95V2ExaWdaLXJWRTI4em16RmREckx5aUx3bEJUMWFn?oc=5"
-      },
-      "first_seen_at": "2026-12-26",
-      "last_seen_at": "2026-12-28"
-    },
-    {
-      "kind": "product",
-      "title": "Best Free AI Voice Generator & Text to Speech (2026)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFaVhTc0ZwaDZ4TkVRUDBsRHdJVmpVZUZMbF9rVHR3QjUtbGhjeVBNQnNBczQ3ckZkNmttRVBJNjZ4cjhOcEZnQm13OThWRzY3TmtiYnRfVQ?oc=5",
-      "summary": "Best Free AI Voice Generator & Text to Speech (2026) Fello AI",
-      "source": "Fello AI",
-      "published_at": "2026-12-25T08:00:00Z",
-      "authors": [],
-      "tags": [
-        "speech_generation"
-      ],
-      "metrics": {},
-      "score": 51.6,
-      "why_cn": "产品方向：语音生成。建议关注实际工作流、输入输出可控性、API/定价与可分享性。",
-      "item_id": "ed50456f3ca1",
-      "title_cn": "",
-      "summary_cn": "",
-      "keywords_cn": [
-        "text to speech"
-      ],
-      "creative_cn": "可拆解其「语音生成」输入—编辑—发布链路，验证是否能形成新的内容模板或交互体验。",
-      "enrichment_fingerprint": "045821e216e56022",
-      "icon": "🎙️",
-      "product_name_cn": "Best Free AI Voice Generator & Text to Speech (2026)",
-      "company_cn": "Fello AI",
-      "what_is_it_cn": "一项围绕语音生成的产品、功能更新或创意工具，具体开放范围以原文为准。",
-      "resource_type_cn": "产品 / 功能",
-      "resource_links": {
-        "source": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFaVhTc0ZwaDZ4TkVRUDBsRHdJVmpVZUZMbF9rVHR3QjUtbGhjeVBNQnNBczQ3ckZkNmttRVBJNjZ4cjhOcEZnQm13OThWRzY3TmtiYnRfVQ?oc=5"
-      },
-      "first_seen_at": "2026-12-28",
-      "last_seen_at": "2026-12-28"
+      "last_seen_at": "2026-12-29"
     }
   ],
   "errors": []
